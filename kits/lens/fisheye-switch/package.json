@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/braj-lens-fisheye-switch",
+  "version": "0.1.0",
+  "description": "A two-state mechanism. Toggle it and watch the physical scene respond.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "style.css"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "UNLICENSED"
+}
