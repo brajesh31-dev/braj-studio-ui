@@ -20,6 +20,7 @@ for(const [id,m] of Object.entries(manifest)){
  const missing=[];
  const check=f=>{if(!fs.existsSync(path.join(root,f)))missing.push(f)};
  for(const f of [demo,m.source.replace(/^\//,''),path.join(dir,'README.md'),path.join(dir,'package.json')])check(f);
+ for(const asset of m.requiredFiles||[]){if(typeof asset!=='string'||path.isAbsolute(asset)||asset.split('/').includes('..'))throw new Error('Invalid package path: '+id);const full=path.join(dir,asset);check(full);if(fs.existsSync(path.join(root,full))&&!fs.statSync(path.join(root,full)).isFile())throw new Error('Expected regular package file: '+full);}
  if(!missing.length){
   const pkg=JSON.parse(read(path.join(dir,'package.json')));
   for(const f of pkg.files || [])check(path.join(dir,f));
