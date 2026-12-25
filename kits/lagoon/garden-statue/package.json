@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/braj-lagoon-garden-statue",
+  "version": "0.1.0",
+  "description": "Select a simulated state; the visual scene reacts to it.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE-UPSTREAM.txt",
+    "LICENSE-FONTS.txt"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "MIT"
+}
