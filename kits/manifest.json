@@ -766,9 +766,10 @@
     "slug": "twin-bronze-horses",
     "pkg": "@brajesh31-dev/braj-relic-twin-bronze-horses",
     "install": "npm install ./kits/relic/twin-bronze-horses",
-    "tag": "braj-control",
+    "tag": "braj-relic-twin-bronze-horses",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-25": {
     "licensed": true,
@@ -1003,9 +1004,10 @@
     "slug": "press-jam",
     "pkg": "@brajesh31-dev/braj-zine-press-jam",
     "install": "npm install ./kits/zine/press-jam",
-    "tag": "braj-control",
+    "tag": "braj-zine-press-jam",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-11": {
     "licensed": false,
@@ -1014,9 +1016,10 @@
     "slug": "transfer-sheet",
     "pkg": "@brajesh31-dev/braj-zine-transfer-sheet",
     "install": "npm install ./kits/zine/transfer-sheet",
-    "tag": "braj-control",
+    "tag": "braj-zine-transfer-sheet",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-12": {
     "licensed": true,
@@ -2240,9 +2243,10 @@
     "slug": "enchanter-lock",
     "pkg": "@brajesh31-dev/braj-relic-enchanter-lock",
     "install": "npm install ./kits/relic/enchanter-lock",
-    "tag": "braj-control",
+    "tag": "braj-relic-enchanter-lock",
     "thumb": "/assets/reference-previews/field-18.webp",
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "field-19": {
     "licensed": false,
@@ -2745,9 +2749,10 @@
     "slug": "rune-orbit",
     "pkg": "@brajesh31-dev/braj-relic-rune-orbit",
     "install": "npm install ./kits/relic/rune-orbit",
-    "tag": "braj-control",
+    "tag": "braj-relic-rune-orbit",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "load-17": {
     "licensed": false,
@@ -3346,9 +3351,10 @@
     "slug": "paper-queue",
     "pkg": "@brajesh31-dev/braj-zine-paper-queue",
     "install": "npm install ./kits/zine/paper-queue",
-    "tag": "braj-control",
+    "tag": "braj-zine-paper-queue",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "list-16": {
     "licensed": true,
@@ -3462,9 +3468,10 @@
     "slug": "push-to-speak",
     "pkg": "@brajesh31-dev/braj-loud-push-to-speak",
     "install": "npm install ./kits/loud/push-to-speak",
-    "tag": "braj-control",
+    "tag": "braj-loud-push-to-speak",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-2": {
     "licensed": false,
@@ -3473,9 +3480,10 @@
     "slug": "night-frequency",
     "pkg": "@brajesh31-dev/braj-zine-night-frequency",
     "install": "npm install ./kits/zine/night-frequency",
-    "tag": "braj-control",
+    "tag": "braj-zine-night-frequency",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-3": {
     "licensed": false,
@@ -3484,9 +3492,10 @@
     "slug": "studio-microphone",
     "pkg": "@brajesh31-dev/braj-zine-studio-microphone",
     "install": "npm install ./kits/zine/studio-microphone",
-    "tag": "braj-control",
+    "tag": "braj-zine-studio-microphone",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-4": {
     "licensed": false,
@@ -3495,9 +3504,10 @@
     "slug": "film-rail",
     "pkg": "@brajesh31-dev/braj-titan-film-rail",
     "install": "npm install ./kits/titan/film-rail",
-    "tag": "braj-control",
+    "tag": "braj-titan-film-rail",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-5": {
     "licensed": true,
@@ -3596,9 +3606,10 @@
     "slug": "branch-player",
     "pkg": "@brajesh31-dev/braj-relic-branch-player",
     "install": "npm install ./kits/relic/branch-player",
-    "tag": "braj-control",
+    "tag": "braj-relic-branch-player",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-13": {
     "licensed": false,
