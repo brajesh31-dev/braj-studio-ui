@@ -6,27 +6,52 @@ const cp = require('node:child_process');
 const root = path.resolve(process.argv[2] || '.');
 const out = path.resolve(process.argv[3] || '_site');
 const prefix = (process.argv[4] || '/braj-studio-ui').replace(/\/$/, '');
+const partial=process.argv.includes('--partial');
 if (out === root || root.startsWith(out + path.sep) || !/^\/[a-zA-Z0-9_.-]+$/.test(prefix)) throw new Error('Invalid build directory or mount path');
 const read = f => fs.readFileSync(path.join(root,f),'utf8');
 const manifest=JSON.parse(read('kits/manifest.json'));
 if(Object.keys(manifest).length!==253) throw new Error('Expected all 253 component records.');
 const requirePath = name => { if(!fs.existsSync(path.join(root,name))) throw new Error('Required source missing: '+name); };
 for(const name of ['index.html','app.js','catalog.js','controls.js','licensed-map.js','styles.css','assets/braj-hero.png','assets/rooms.png','assets/control-materials.png','assets/reference-previews/LICENSE.txt']) requirePath(name);
+const publicManifest={}, skipped=[];
 for(const [id,m] of Object.entries(manifest)){
  const demo=m.preview.replace(/^\//,''); const dir=path.dirname(demo);
- for(const f of [demo,m.source.replace(/^\//,''),path.join(dir,'README.md'),path.join(dir,'package.json')]) requirePath(f);
- if(m.thumb)requirePath(m.thumb.replace(/^\//,''));
- const pkg=JSON.parse(read(path.join(dir,'package.json')));
- for(const f of pkg.files || [])requirePath(path.join(dir,f));
- const result=cp.spawnSync(process.execPath,['--check',path.join(root,dir,pkg.main)],{encoding:'utf8'});
- if(result.status!==0)throw new Error('Invalid component '+id+': '+result.stderr);
+ const missing=[];
+ const check=f=>{if(!fs.existsSync(path.join(root,f)))missing.push(f)};
+ for(const f of [demo,m.source.replace(/^\//,''),path.join(dir,'README.md'),path.join(dir,'package.json')])check(f);
+ if(!missing.length){
+  const pkg=JSON.parse(read(path.join(dir,'package.json')));
+  for(const f of pkg.files || [])check(path.join(dir,f));
+  if(!missing.length){
+   const result=cp.spawnSync(process.execPath,['--check',path.join(root,dir,pkg.main)],{encoding:'utf8'});
+   if(result.status!==0)throw new Error('Invalid component '+id+': '+result.stderr);
+  }
+ }
+ if(missing.length){
+  if(!partial)throw new Error('Required source missing: '+missing[0]);
+  skipped.push(id);
+  publicManifest[id]={...m,published:false,licensed:false,preview:null,source:null,thumb:null,install:'Source upload pending'};
+ }else{
+  let thumb=m.thumb;
+  if(thumb&&!fs.existsSync(path.join(root,thumb.replace(/^\//,'')))){if(!partial)throw new Error('Missing visual preview: '+thumb);thumb=null;}
+  publicManifest[id]={...m,thumb,published:true};
+ }
 }
+const readyCount=Object.keys(publicManifest).length-skipped.length;
+if(partial&&readyCount===0) throw new Error('No complete component packages uploaded');
 fs.mkdirSync(out,{recursive:true});
 for(const name of ['index.html','app.js','catalog.js','controls.js','licensed-map.js','styles.css','kits','assets'])fs.cpSync(path.join(root,name),path.join(out,name),{recursive:true,force:true});
 const outputFile = (name,fn) => {const p=path.join(out,name);fs.writeFileSync(p,fn(fs.readFileSync(p,'utf8')));};
 const markup=s=>s.replace(/(href|src)="\/(?!\/)/g, '$1="'+prefix+'/');
 outputFile('index.html',markup);
 outputFile('app.js',s=>{
+ if(partial){
+  s=s.replace('253 controls from 21 original sets. Every demo responds to you, and underneath the animation is a real interface.',readyCount+' of 253 component source packages published. The rest are interactive preview prototypes; downloads will appear as source uploads finish.');
+  s=s.replace("(kit?.licensed?'Attributed upstream visual runtime; audio removed.':'Original locally implemented demonstration.')","(kit?.published===false?'Interactive preview prototype; standalone source upload pending.':kit?.licensed?'Attributed upstream visual runtime; audio removed.':'Original locally implemented demonstration.')");
+  s=s.replace("+esc(st.name)+'</p>","+esc(st.name)+(k?.published===false?' · Preview only':'')+'</p>");
+  s=s.replace("<button class=\"blackbtn copy\">Copy</button>","<button class=\"blackbtn copy\">Copy</button>");
+  s=s.replace("e.currentTarget.textContent='Copied'","e.currentTarget.textContent=kit?.published===false?'Source pending':'Copied'");
+ }
  const declaration="const mount="+JSON.stringify(prefix)+";";
  s=s.replace("'use strict';","'use strict';\n"+declaration);
  s=s.replace('const base=()=>location.pathname.replace','const base=()=>location.pathname.slice(mount.length).replace');
@@ -39,9 +64,11 @@ outputFile('app.js',s=>{
  s=s.replace("||'/controls.js'","||mount+'/controls.js'");
  return s;
 });
-outputFile('licensed-map.js',s=>s.replace(/"\/(kits|assets)\//g,'"'+prefix+'/$1/'));
+fs.writeFileSync(path.join(out,'licensed-map.js'),'const KIT_MAP = '+JSON.stringify(publicManifest).replace(/"\/(kits|assets)\//g,'"'+prefix+'/$1/')+';\n');
+fs.writeFileSync(path.join(out,'kits','manifest.json'),JSON.stringify(publicManifest,null,2)+'\n');
 outputFile('controls.js',s=>s.replace(/\/assets\/control-materials\.png/g,prefix+'/assets/control-materials.png'));
-for(const m of Object.values(manifest)){
+for(const m of Object.values(publicManifest)){
+ if(!m.published)continue;
  if(!m.licensed || m.provenance?.repo==='capsule-club-ui'){
   const f=path.join(path.dirname(m.preview.replace(/^\//,'')),'component.js');
   if(fs.existsSync(path.join(out,f)))outputFile(f,s=>s.replace(/\/assets\/control-materials\.png/g,prefix+'/assets/control-materials.png'));
@@ -54,4 +81,4 @@ for(const route of routes){const dir=path.join(out,route);fs.mkdirSync(dir,{recu
 fs.copyFileSync(path.join(out,'index.html'),path.join(out,'404.html'));
 fs.writeFileSync(path.join(out,'.nojekyll'),'');
 for(const f of ['app.js','controls.js','licensed-map.js','catalog.js']){const r=cp.spawnSync(process.execPath,['--check',path.join(out,f)],{encoding:'utf8'});if(r.status!==0)throw new Error(r.stderr);}
-console.log('Verified '+Object.keys(manifest).length+' components; prepared '+routes.length+' routes at '+prefix);
+console.log('Verified '+readyCount+' complete component packages; '+skipped.length+' preview-only; prepared '+routes.length+' routes at '+prefix);
