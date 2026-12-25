@@ -20,8 +20,13 @@ jobs:
         uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Verify all component packages and prepare Pages site
-        run: node tools/build-pages.cjs . _site /braj-studio-ui
+      - name: Verify uploaded packages and prepare Pages site
+        run: |
+          if test -f pages-ready.txt && grep -qx full pages-ready.txt; then
+            node tools/build-pages.cjs . _site /braj-studio-ui
+          else
+            node tools/build-pages.cjs . _site /braj-studio-ui --partial
+          fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
