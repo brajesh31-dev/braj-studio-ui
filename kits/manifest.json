@@ -699,9 +699,10 @@
     "slug": "refraction-ruler",
     "pkg": "@brajesh31-dev/braj-glass-refraction-ruler",
     "install": "npm install ./kits/glass/refraction-ruler",
-    "tag": "braj-control",
+    "tag": "braj-glass-refraction-ruler",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-20": {
     "licensed": false,
@@ -710,9 +711,10 @@
     "slug": "liquid-paddle",
     "pkg": "@brajesh31-dev/braj-glass-liquid-paddle",
     "install": "npm install ./kits/glass/liquid-paddle",
-    "tag": "braj-control",
+    "tag": "braj-glass-liquid-paddle",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-21": {
     "licensed": false,
@@ -721,9 +723,10 @@
     "slug": "click-track",
     "pkg": "@brajesh31-dev/braj-glass-click-track",
     "install": "npm install ./kits/glass/click-track",
-    "tag": "braj-control",
+    "tag": "braj-glass-click-track",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-22": {
     "licensed": true,
@@ -1185,9 +1188,10 @@
     "slug": "iridescent-pass",
     "pkg": "@brajesh31-dev/braj-glass-iridescent-pass",
     "install": "npm install ./kits/glass/iridescent-pass",
-    "tag": "braj-control",
+    "tag": "braj-glass-iridescent-pass",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-24": {
     "licensed": false,
@@ -1725,9 +1729,10 @@
     "slug": "clear-dome-check",
     "pkg": "@brajesh31-dev/braj-glass-clear-dome-check",
     "install": "npm install ./kits/glass/clear-dome-check",
-    "tag": "braj-control",
+    "tag": "braj-glass-clear-dome-check",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "choice-16": {
     "licensed": false,
@@ -1736,9 +1741,10 @@
     "slug": "lenticular-disc",
     "pkg": "@brajesh31-dev/braj-glass-lenticular-disc",
     "install": "npm install ./kits/glass/lenticular-disc",
-    "tag": "braj-control",
+    "tag": "braj-glass-lenticular-disc",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "choice-17": {
     "licensed": true,
@@ -1935,9 +1941,10 @@
     "slug": "acrylic-segments",
     "pkg": "@brajesh31-dev/braj-glass-acrylic-segments",
     "install": "npm install ./kits/glass/acrylic-segments",
-    "tag": "braj-control",
+    "tag": "braj-glass-acrylic-segments",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "tabs-10": {
     "licensed": true,
@@ -2198,9 +2205,10 @@
     "slug": "clear-field",
     "pkg": "@brajesh31-dev/braj-glass-clear-field",
     "install": "npm install ./kits/glass/clear-field",
-    "tag": "braj-control",
+    "tag": "braj-glass-clear-field",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "field-17": {
     "licensed": true,
@@ -2442,9 +2450,10 @@
     "slug": "crystal-counter",
     "pkg": "@brajesh31-dev/braj-glass-crystal-counter",
     "install": "npm install ./kits/glass/crystal-counter",
-    "tag": "braj-control",
+    "tag": "braj-glass-crystal-counter",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "step-15": {
     "licensed": true,
@@ -2676,9 +2685,10 @@
     "slug": "cell-stack",
     "pkg": "@brajesh31-dev/braj-glass-cell-stack",
     "install": "npm install ./kits/glass/cell-stack",
-    "tag": "braj-control",
+    "tag": "braj-glass-cell-stack",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "load-13": {
     "licensed": false,
@@ -2687,9 +2697,10 @@
     "slug": "shining-rod",
     "pkg": "@brajesh31-dev/braj-glass-shining-rod",
     "install": "npm install ./kits/glass/shining-rod",
-    "tag": "braj-control",
+    "tag": "braj-glass-shining-rod",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "load-14": {
     "licensed": false,
@@ -2698,9 +2709,10 @@
     "slug": "orbit-wheel",
     "pkg": "@brajesh31-dev/braj-glass-orbit-wheel",
     "install": "npm install ./kits/glass/orbit-wheel",
-    "tag": "braj-control",
+    "tag": "braj-glass-orbit-wheel",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "load-15": {
     "licensed": true,
