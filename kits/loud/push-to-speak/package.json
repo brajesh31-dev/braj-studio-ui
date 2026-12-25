@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/braj-loud-push-to-speak",
+  "version": "0.1.0",
+  "description": "An operable local object with visual state, timing, or controls.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "style.css"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "UNLICENSED"
+}
