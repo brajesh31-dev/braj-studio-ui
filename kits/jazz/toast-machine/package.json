@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/braj-jazz-toast-machine",
+  "version": "0.1.0",
+  "description": "Trigger a local message, dialog or hint, then dismiss it.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE-UPSTREAM.txt",
+    "LICENSE-FONTS.txt"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "MIT"
+}
