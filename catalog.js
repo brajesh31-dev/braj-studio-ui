@@ -296,7 +296,7 @@ worlds:[
 {id:'agent-flow',name:'Signal Desk',desc:'A simulated agent work queue with visible steps and local sample output.',kind:'demo',variant:'agent'},
 {id:'connections',name:'Link Atlas',desc:'A local prototype illustrating how related records can be organized.',kind:'demo',variant:'graph'}],
 games:[
-{id:'lantern',name:'Lantern Run',desc:'A playable compact arcade maze; guide a character through the lanterns.',kind:'game',variant:'maze'},
+{id:'lantern',name:'Lantern Run',desc:'A playable castle platform trial where failed attempts leave stepping remnants.',kind:'game',variant:'maze'},
 {id:'kick',name:'Street Rhythm',desc:'Time an arcade movement and earn points for precise inputs.',kind:'game',variant:'timing'},
 {id:'spin',name:'Color Turntable',desc:'A playable tabletop spin-art machine. Pick colors and draw as the disk turns.',kind:'game',variant:'spin'},
 {id:'pop',name:'Pop Pocket',desc:'A tactile field of bubbles. Pop them, track the count, and reset.',kind:'game',variant:'bubble'},
