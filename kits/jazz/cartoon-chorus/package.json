@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/braj-jazz-cartoon-chorus",
+  "version": "0.1.0",
+  "description": "Increment, decrement or rate within a defined range.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE-UPSTREAM.txt",
+    "LICENSE-FONTS.txt"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "MIT"
+}
