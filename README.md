@@ -20,7 +20,7 @@
 
 ## Overview
 
-BRAJ Studio groups interactive experiments by four portfolio rooms: Interfaces, Worlds, Tech Demos and Games. The homepage uses original letter artwork, staged entry, per-letter hover markers and direct room navigation. Project pages combine an introductory visual stage, narrative chapters, a progress-aware bottom rail and relevant controls. The portfolio also includes a guided five-project route, index, methodology, about and contact pages.
+BRAJ Studio groups interactive experiments by four portfolio rooms: Interfaces, Worlds, Tech Demos and Games. The homepage uses original letter artwork, staged entry, per-letter hover markers and direct room navigation. Each room has an illustrated overview, hover/focus selection, a fully native scrolling project reel, progressive reveals, scroll-dependent parallax and a visible reading-progress indicator. Project pages combine an introductory visual stage, narrative chapters, a progress-aware bottom rail and relevant controls. The portfolio also includes a guided five-project route, index, methodology, about and contact pages.
 
 The local component inventory comprises 253 independently structured controls in 21 themed kits. GitHub Pages is published incrementally as each package's actual files arrive and pass the build gate; incomplete public packages are explicitly labelled preview-only. The local inventory count is not the current public package count.
 
@@ -109,7 +109,7 @@ The [detailed reference audit](docs/reference-audit.md) records individual prove
 
 ## Testing and deployment
 
-Each independent package exposes JavaScript syntax checks. The GitHub Pages build verifies the expected inventory, required files, package content, syntax and generated route paths. GitHub Actions deploys the verified source snapshot; a release marker triggers staged deployments. This keeps the public homepage available while the remaining source files are uploaded.
+Each independent package exposes JavaScript syntax checks. The GitHub Pages build verifies the expected inventory, every nested required package file, syntax and generated route paths. The full-release workflow also runs offline npm pack validation for all 253 packages. The current local verification found all 253 pack content lists complete. GitHub Actions deploys the verified source snapshot; a release marker triggers staged deployments. This keeps the public homepage available while the remaining source files are uploaded.
 
 The main branch is the repository's integration branch. Actual changes are committed one file at a time. No registry release is claimed unless independently verified.
 
