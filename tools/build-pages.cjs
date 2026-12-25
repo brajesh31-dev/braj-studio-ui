@@ -13,7 +13,7 @@ const read = f => fs.readFileSync(path.join(root,f),'utf8');
 const manifest=JSON.parse(read('kits/manifest.json'));
 if(Object.keys(manifest).length!==253) throw new Error('Expected all 253 component records.');
 const requirePath = name => { if(!fs.existsSync(path.join(root,name))) throw new Error('Required source missing: '+name); };
-for(const name of ['index.html','app.js','catalog.js','controls.js','licensed-map.js','styles.css','assets/braj-hero.png','assets/rooms.png','assets/control-materials.png','assets/reference-previews/LICENSE.txt']) requirePath(name);
+for(const name of ['index.html','app.js','catalog.js','controls.js','licensed-map.js','styles.css','assets/braj-hero.png','assets/rooms.png','assets/control-materials.png','assets/project-previews.png','assets/fonts/Archivo.ttf','assets/fonts/Archivo-OFL.txt','assets/reference-previews/LICENSE.txt']) requirePath(name);
 const publicManifest={}, skipped=[];
 for(const [id,m] of Object.entries(manifest)){
  const demo=m.preview.replace(/^\//,''); const dir=path.dirname(demo);
@@ -78,7 +78,7 @@ for(const m of Object.values(publicManifest)){
 outputFile('index.html',s=>s.replace(/(?:href|src)="([^"]+\.(?:css|js))"/g,(full,url)=>{const rel=url.slice(prefix.length+1);const f=path.join(out,rel);if(!fs.existsSync(f))return full;const version=crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0,12);return full.replace(url,url+'?v='+version);}));
 const ctx=vm.createContext({});
 vm.runInContext(read('catalog.js')+';globalThis.routes=Object.values(PROJECTS).flat().map(p=>p.id);',ctx);
-const routes=['components','interfaces','worlds','tech-demos','games','about','contact','how-i-work','credits',...ctx.routes.map(id=>'project/'+id)];
+const routes=['components','interfaces','worlds','tech-demos','games','about','contact','how-i-work','credits','privacy','terms','project/print-workshop',...ctx.routes.map(id=>'project/'+id)];
 for(const route of routes){const dir=path.join(out,route);fs.mkdirSync(dir,{recursive:true});fs.copyFileSync(path.join(out,'index.html'),path.join(dir,'index.html'));}
 fs.copyFileSync(path.join(out,'index.html'),path.join(out,'404.html'));
 fs.writeFileSync(path.join(out,'.nojekyll'),'');
