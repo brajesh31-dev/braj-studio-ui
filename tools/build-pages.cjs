@@ -60,6 +60,8 @@ outputFile('app.js',s=>{
  s=s.replace("'<a href=\"'+href+'", "'<a href=\"'+mount+href+'");
  s=s.replace('location.pathname===href||location.pathname+location.hash===href','base()===href||base()+location.hash===href');
  s=s.replace("history.pushState({},'','/components", "history.pushState({},'',mount+'/components");
+ s=s.replace("navigate('/project/lens?control='", "navigate(mount+'/project/lens?control='");
+ s=s.replace("history.replaceState({},'','/project/lens?control='", "history.replaceState({},'',mount+'/project/lens?control='");
  s=s.replace("url.pathname==='/components'","url.pathname.replace(mount,'').replace(/\\/$/,'')==='/components'");
  s=s.replace(/url\(\/assets\//g,'url('+prefix+'/assets/');
  s=s.replace("||'/controls.js'","||mount+'/controls.js'");
