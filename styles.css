@@ -33,3 +33,34 @@ footer.site-footer{display:flex;gap:20px;justify-content:space-between;margin:25
 @media(max-width:650px){.detail-main>.exact-frame{width:100%;height:340px}.catalog-title{-webkit-text-stroke:1.5px var(--ink)}}
 .detail-main>.exact-frame{width:min(680px,87vw);height:min(390px,48vh);transform:scale(1.22);transform-origin:center center;box-shadow:none;border-radius:0}
 @media(max-width:650px){.detail-main>.exact-frame{transform:none;width:100%;height:320px}}
+
+/* Homepage refinements: the four-letter artwork remains original to Braj Studio. */
+@font-face{font-family:Archivo;src:url('./assets/fonts/Archivo.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+:root{font-family:Archivo,Arial,Helvetica,sans-serif;--ink:#0d171d;--mute:#59666e}
+#topbar{font-size:16px;padding-top:25px;padding-bottom:25px}
+.brand{font-weight:700}
+.topnav{gap:24px}
+.hero-art{position:relative;width:100%;isolation:isolate}
+.hero-word .hero-measure{visibility:hidden;display:block}
+.hero-word .hero-slice{position:absolute;inset:0;clip-path:inset(var(--clip));pointer-events:none;transform:translate(var(--sx,0px),var(--sy,0px));transition:transform .48s cubic-bezier(.2,.85,.2,1);filter:none}
+.letter-links a:hover::before{content:none}
+.letter-links a .room-label{border-top:0;position:relative;font-weight:700;padding-top:9px;width:100%;transform:none}
+.room-label::before{content:"";position:absolute;left:8px;top:0;width:75%;height:2.5px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .23s ease}
+.letter-links a:hover .room-label,.letter-links a:focus-visible .room-label{transform:none}
+.letter-links a:hover .room-label::before,.letter-links a:focus-visible .room-label::before{transform:scaleX(1)}
+.home-foot{font-size:clamp(15px,1.35vw,20px);bottom:28px}
+.home-foot strong,.home-foot a{font-weight:700}
+@media(min-width:900px){
+ body:has(.home){overflow:hidden}
+ .home{height:100svh;min-height:0;padding:115px 2vw 95px}
+ .hero-word{width:100%;max-width:1840px}
+ .hero-word img{height:56svh;max-height:630px;object-fit:fill}
+ .letter-links{inset:0 0 -29px;gap:0}
+ .room-label{padding-left:20px}
+ .room-label::before{left:20px}
+}
+@media(max-width:650px){#topbar{font-size:14px;padding:14px 17px}.hero-word .hero-slice{height:100%;object-fit:fill}.room-label::before{left:3px}.home-foot{font-size:14px}.home{padding:80px 9px 95px}}
+@media(prefers-reduced-motion:reduce){.hero-word .hero-slice{transform:none!important}}
+.home.route{animation:home-arrive .28s ease both}
+@keyframes home-arrive{from{opacity:.94;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:900px){.letter-links{grid-template-columns:26.5% 25.7% 24% 23.8%;bottom:-14px}.hero-art{transform:scaleY(1.035);transform-origin:center bottom}}
