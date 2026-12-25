@@ -1202,9 +1202,10 @@
     "slug": "mechanical-key",
     "pkg": "@brajesh31-dev/braj-object-mechanical-key",
     "install": "npm install ./kits/object/mechanical-key",
-    "tag": "braj-control",
+    "tag": "braj-object-mechanical-key",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-25": {
     "licensed": true,
@@ -1399,9 +1400,10 @@
     "slug": "seal-press",
     "pkg": "@brajesh31-dev/braj-object-seal-press",
     "install": "npm install ./kits/object/seal-press",
-    "tag": "braj-control",
+    "tag": "braj-object-seal-press",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "hold-11": {
     "licensed": true,
@@ -3519,9 +3521,10 @@
     "slug": "pocket-recorder",
     "pkg": "@brajesh31-dev/braj-object-pocket-recorder",
     "install": "npm install ./kits/object/pocket-recorder",
-    "tag": "braj-control",
+    "tag": "braj-object-pocket-recorder",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-7": {
     "licensed": false,
@@ -3530,9 +3533,10 @@
     "slug": "instant-snapshot",
     "pkg": "@brajesh31-dev/braj-object-instant-snapshot",
     "install": "npm install ./kits/object/instant-snapshot",
-    "tag": "braj-control",
+    "tag": "braj-object-instant-snapshot",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-8": {
     "licensed": false,
@@ -3541,9 +3545,10 @@
     "slug": "disc-player",
     "pkg": "@brajesh31-dev/braj-object-disc-player",
     "install": "npm install ./kits/object/disc-player",
-    "tag": "braj-control",
+    "tag": "braj-object-disc-player",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-9": {
     "licensed": false,
@@ -3552,9 +3557,10 @@
     "slug": "foil-collector",
     "pkg": "@brajesh31-dev/braj-object-foil-collector",
     "install": "npm install ./kits/object/foil-collector",
-    "tag": "braj-control",
+    "tag": "braj-object-foil-collector",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-10": {
     "licensed": false,
@@ -3563,9 +3569,10 @@
     "slug": "brass-flame",
     "pkg": "@brajesh31-dev/braj-object-brass-flame",
     "install": "npm install ./kits/object/brass-flame",
-    "tag": "braj-control",
+    "tag": "braj-object-brass-flame",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-11": {
     "licensed": true,
