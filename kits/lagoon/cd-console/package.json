@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/braj-lagoon-cd-console",
+  "version": "0.1.0",
+  "description": "An operable local object with visual state, timing, or controls.",
+  "private": true,
+  "type": "commonjs",
+  "main": "component.js",
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE-UPSTREAM.txt",
+    "LICENSE-FONTS.txt"
+  ],
+  "scripts": {
+    "check": "node --check component.js"
+  },
+  "license": "MIT"
+}
