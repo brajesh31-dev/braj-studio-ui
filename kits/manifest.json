@@ -418,9 +418,10 @@
     "slug": "fisheye-switch",
     "pkg": "@brajesh31-dev/braj-lens-fisheye-switch",
     "install": "npm install ./kits/lens/fisheye-switch",
-    "tag": "braj-control",
+    "tag": "braj-lens-fisheye-switch",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-1": {
     "licensed": true,
@@ -854,9 +855,10 @@
     "slug": "optical-stretch",
     "pkg": "@brajesh31-dev/braj-lens-optical-stretch",
     "install": "npm install ./kits/lens/optical-stretch",
-    "tag": "braj-control",
+    "tag": "braj-lens-optical-stretch",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-1": {
     "licensed": true,
@@ -1238,9 +1240,10 @@
     "slug": "optic-purchase",
     "pkg": "@brajesh31-dev/braj-lens-optic-purchase",
     "install": "npm install ./kits/lens/optic-purchase",
-    "tag": "braj-control",
+    "tag": "braj-lens-optic-purchase",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-28": {
     "licensed": false,
@@ -1249,9 +1252,10 @@
     "slug": "lens-dispatch",
     "pkg": "@brajesh31-dev/braj-lens-lens-dispatch",
     "install": "npm install ./kits/lens/lens-dispatch",
-    "tag": "braj-control",
+    "tag": "braj-lens-lens-dispatch",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "hold-1": {
     "licensed": true,
@@ -1508,9 +1512,10 @@
     "slug": "perspective-confirm",
     "pkg": "@brajesh31-dev/braj-lens-perspective-confirm",
     "install": "npm install ./kits/lens/perspective-confirm",
-    "tag": "braj-control",
+    "tag": "braj-lens-perspective-confirm",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "choice-1": {
     "licensed": true,
@@ -1810,9 +1815,10 @@
     "slug": "fisheye-check",
     "pkg": "@brajesh31-dev/braj-lens-fisheye-check",
     "install": "npm install ./kits/lens/fisheye-check",
-    "tag": "braj-control",
+    "tag": "braj-lens-fisheye-check",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "tabs-1": {
     "licensed": true,
@@ -2243,9 +2249,10 @@
     "slug": "optic-privacy",
     "pkg": "@brajesh31-dev/braj-lens-optic-privacy",
     "install": "npm install ./kits/lens/optic-privacy",
-    "tag": "braj-control",
+    "tag": "braj-lens-optic-privacy",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "step-1": {
     "licensed": true,
@@ -2747,9 +2754,10 @@
     "slug": "focal-loader",
     "pkg": "@brajesh31-dev/braj-lens-focal-loader",
     "install": "npm install ./kits/lens/focal-loader",
-    "tag": "braj-control",
+    "tag": "braj-lens-focal-loader",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "agent-1": {
     "licensed": true,
@@ -2890,9 +2898,10 @@
     "slug": "focal-assistant",
     "pkg": "@brajesh31-dev/braj-lens-focal-assistant",
     "install": "npm install ./kits/lens/focal-assistant",
-    "tag": "braj-control",
+    "tag": "braj-lens-focal-assistant",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "note-1": {
     "licensed": true,
@@ -3111,9 +3120,10 @@
     "slug": "wide-type",
     "pkg": "@brajesh31-dev/braj-lens-wide-type",
     "install": "npm install ./kits/lens/wide-type",
-    "tag": "braj-control",
+    "tag": "braj-lens-wide-type",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "list-1": {
     "licensed": true,
@@ -3602,8 +3612,9 @@
     "slug": "wide-talk",
     "pkg": "@brajesh31-dev/braj-lens-wide-talk",
     "install": "npm install ./kits/lens/wide-talk",
-    "tag": "braj-control",
+    "tag": "braj-lens-wide-talk",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   }
 }
