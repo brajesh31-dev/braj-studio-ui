@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const cp = require('node:child_process');
+const crypto = require('node:crypto');
 const root = path.resolve(process.argv[2] || '.');
 const out = path.resolve(process.argv[3] || '_site');
 const prefix = (process.argv[4] || '/braj-studio-ui').replace(/\/$/, '');
@@ -30,7 +31,7 @@ for(const [id,m] of Object.entries(manifest)){
  if(missing.length){
   if(!partial)throw new Error('Required source missing: '+missing[0]);
   skipped.push(id);
-  publicManifest[id]={...m,published:false,licensed:false,preview:null,source:null,thumb:null,install:'Source upload pending'};
+  publicManifest[id]={...m,published:false,licensed:false,visualReconstruction:false,preview:null,source:null,thumb:null,install:'Source upload pending'};
  }else{
   let thumb=m.thumb;
   if(thumb&&!fs.existsSync(path.join(root,thumb.replace(/^\//,'')))){if(!partial)throw new Error('Missing visual preview: '+thumb);thumb=null;}
@@ -47,7 +48,7 @@ outputFile('index.html',markup);
 outputFile('app.js',s=>{
  if(partial){
   s=s.replace('253 controls from 21 original sets. Every demo responds to you, and underneath the animation is a real interface.',readyCount+' of 253 component source packages published. The rest are interactive preview prototypes; downloads will appear as source uploads finish.');
-  s=s.replace("(kit?.licensed?'Attributed upstream visual runtime; audio removed.':'Original locally implemented demonstration.')","(kit?.published===false?'Interactive preview prototype; standalone source upload pending.':kit?.licensed?'Attributed upstream visual runtime; audio removed.':'Original locally implemented demonstration.')");
+  s=s.replace("(kit?.licensed?'Attributed upstream visual runtime; audio removed.':kit?.visualReconstruction?'Original visual reconstruction from the observed reference; no upstream source available.':'Original locally implemented demonstration.')","(kit?.published===false?'Interactive preview prototype; standalone source upload pending.':kit?.licensed?'Attributed upstream visual runtime; audio removed.':kit?.visualReconstruction?'Original visual reconstruction from the observed reference; no upstream source available.':'Original locally implemented demonstration.')");
   s=s.replace("+esc(st.name)+'</p>","+esc(st.name)+(k?.published===false?' · Preview only':'')+'</p>");
   s=s.replace("<button class=\"blackbtn copy\">Copy</button>","<button class=\"blackbtn copy\">Copy</button>");
   s=s.replace("e.currentTarget.textContent='Copied'","e.currentTarget.textContent=kit?.published===false?'Source pending':'Copied'");
@@ -74,6 +75,7 @@ for(const m of Object.values(publicManifest)){
   if(fs.existsSync(path.join(out,f)))outputFile(f,s=>s.replace(/\/assets\/control-materials\.png/g,prefix+'/assets/control-materials.png'));
  }
 }
+outputFile('index.html',s=>s.replace(/(?:href|src)="([^"]+\.(?:css|js))"/g,(full,url)=>{const rel=url.slice(prefix.length+1);const f=path.join(out,rel);if(!fs.existsSync(f))return full;const version=crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0,12);return full.replace(url,url+'?v='+version);}));
 const ctx=vm.createContext({});
 vm.runInContext(read('catalog.js')+';globalThis.routes=Object.values(PROJECTS).flat().map(p=>p.id);',ctx);
 const routes=['components','interfaces','worlds','tech-demos','games','about','contact','how-i-work','credits',...ctx.routes.map(id=>'project/'+id)];
