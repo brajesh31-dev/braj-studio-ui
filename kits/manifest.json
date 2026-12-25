@@ -151,15 +151,19 @@
     }
   },
   "toggle-11": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/daybreak-terminal/index.html",
     "source": "/kits/lagoon/daybreak-terminal/component.js",
     "slug": "daybreak-terminal",
     "pkg": "@brajesh31-dev/braj-lagoon-daybreak-terminal",
     "install": "npm install ./kits/lagoon/daybreak-terminal",
-    "tag": "braj-control",
+    "tag": "paradise-toggle",
     "thumb": "/assets/reference-previews/toggle-11.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/toggle.js"
+    }
   },
   "toggle-12": {
     "licensed": true,
@@ -252,92 +256,124 @@
     }
   },
   "toggle-18": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/round-portal/index.html",
     "source": "/kits/relic/round-portal/component.js",
     "slug": "round-portal",
     "pkg": "@brajesh31-dev/braj-relic-round-portal",
     "install": "npm install ./kits/relic/round-portal",
-    "tag": "braj-control",
+    "tag": "fellowship-door",
     "thumb": "/assets/reference-previews/toggle-18.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "door/door.js"
+    }
   },
   "toggle-19": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/fractured-relic/index.html",
     "source": "/kits/relic/fractured-relic/component.js",
     "slug": "fractured-relic",
     "pkg": "@brajesh31-dev/braj-relic-fractured-relic",
     "install": "npm install ./kits/relic/fractured-relic",
-    "tag": "braj-control",
+    "tag": "fellowship-sword",
     "thumb": "/assets/reference-previews/toggle-19.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "sword/sword.js"
+    }
   },
   "toggle-20": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/star-crystal/index.html",
     "source": "/kits/relic/star-crystal/component.js",
     "slug": "star-crystal",
     "pkg": "@brajesh31-dev/braj-relic-star-crystal",
     "install": "npm install ./kits/relic/star-crystal",
-    "tag": "braj-control",
+    "tag": "fellowship-glass",
     "thumb": "/assets/reference-previews/toggle-20.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "glass/glass.js"
+    }
   },
   "toggle-21": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/bronze-chime/index.html",
     "source": "/kits/relic/bronze-chime/component.js",
     "slug": "bronze-chime",
     "pkg": "@brajesh31-dev/braj-relic-bronze-chime",
     "install": "npm install ./kits/relic/bronze-chime",
-    "tag": "braj-control",
+    "tag": "fellowship-bell",
     "thumb": "/assets/reference-previews/toggle-21.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "bell/bell.js"
+    }
   },
   "toggle-22": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/lunar-hook/index.html",
     "source": "/kits/relic/lunar-hook/component.js",
     "slug": "lunar-hook",
     "pkg": "@brajesh31-dev/braj-relic-lunar-hook",
     "install": "npm install ./kits/relic/lunar-hook",
-    "tag": "braj-control",
+    "tag": "fellowship-focus",
     "thumb": "/assets/reference-previews/toggle-22.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "focus/focus.js"
+    }
   },
   "toggle-23": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/iron-clasp/index.html",
     "source": "/kits/relic/iron-clasp/component.js",
     "slug": "iron-clasp",
     "pkg": "@brajesh31-dev/braj-relic-iron-clasp",
     "install": "npm install ./kits/relic/iron-clasp",
-    "tag": "braj-control",
+    "tag": "fellowship-lock",
     "thumb": "/assets/reference-previews/toggle-23.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "lock/lock.js"
+    }
   },
   "toggle-24": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/bridge-lever/index.html",
     "source": "/kits/relic/bridge-lever/component.js",
     "slug": "bridge-lever",
     "pkg": "@brajesh31-dev/braj-relic-bridge-lever",
     "install": "npm install ./kits/relic/bridge-lever",
-    "tag": "braj-control",
+    "tag": "fellowship-ward",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "ward/ward.js"
+    }
   },
   "toggle-25": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/gilded-trumpet/index.html",
     "source": "/kits/relic/gilded-trumpet/component.js",
     "slug": "gilded-trumpet",
     "pkg": "@brajesh31-dev/braj-relic-gilded-trumpet",
     "install": "npm install ./kits/relic/gilded-trumpet",
-    "tag": "braj-control",
+    "tag": "fellowship-rally",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "rally/rally.js"
+    }
   },
   "toggle-26": {
     "licensed": false,
@@ -346,9 +382,10 @@
     "slug": "petal-orbit",
     "pkg": "@brajesh31-dev/braj-orbit-petal-orbit",
     "install": "npm install ./kits/orbit/petal-orbit",
-    "tag": "braj-control",
+    "tag": "braj-orbit-petal-orbit",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "toggle-27": {
     "licensed": false,
@@ -357,9 +394,10 @@
     "slug": "jelly-constellation",
     "pkg": "@brajesh31-dev/braj-orbit-jelly-constellation",
     "install": "npm install ./kits/orbit/jelly-constellation",
-    "tag": "braj-control",
+    "tag": "braj-orbit-jelly-constellation",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "toggle-28": {
     "licensed": false,
@@ -368,9 +406,10 @@
     "slug": "lunar-dust",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-dust",
     "install": "npm install ./kits/orbit/lunar-dust",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-dust",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "toggle-29": {
     "licensed": false,
@@ -564,26 +603,34 @@
     }
   },
   "slider-13": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/water-spectrum/index.html",
     "source": "/kits/lagoon/water-spectrum/component.js",
     "slug": "water-spectrum",
     "pkg": "@brajesh31-dev/braj-lagoon-water-spectrum",
     "install": "npm install ./kits/lagoon/water-spectrum",
-    "tag": "braj-control",
+    "tag": "paradise-eq",
     "thumb": "/assets/reference-previews/slider-13.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/eq.js"
+    }
   },
   "slider-14": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/pool-shimmer/index.html",
     "source": "/kits/lagoon/pool-shimmer/component.js",
     "slug": "pool-shimmer",
     "pkg": "@brajesh31-dev/braj-lagoon-pool-shimmer",
     "install": "npm install ./kits/lagoon/pool-shimmer",
-    "tag": "braj-control",
+    "tag": "paradise-pool-slider",
     "thumb": "/assets/reference-previews/slider-14.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/slider.js"
+    }
   },
   "slider-15": {
     "licensed": true,
@@ -694,15 +741,19 @@
     }
   },
   "slider-23": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/moonlit-basin/index.html",
     "source": "/kits/relic/moonlit-basin/component.js",
     "slug": "moonlit-basin",
     "pkg": "@brajesh31-dev/braj-relic-moonlit-basin",
     "install": "npm install ./kits/relic/moonlit-basin",
-    "tag": "braj-control",
+    "tag": "fellowship-pool",
     "thumb": "/assets/reference-previews/slider-23.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "pool/pool.js"
+    }
   },
   "slider-24": {
     "licensed": false,
@@ -716,26 +767,34 @@
     "provenance": null
   },
   "slider-25": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/canal-sluice/index.html",
     "source": "/kits/relic/canal-sluice/component.js",
     "slug": "canal-sluice",
     "pkg": "@brajesh31-dev/braj-relic-canal-sluice",
     "install": "npm install ./kits/relic/canal-sluice",
-    "tag": "braj-control",
+    "tag": "fellowship-rain",
     "thumb": "/assets/reference-previews/slider-25.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "rain/rain.js"
+    }
   },
   "slider-26": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/clockwork-wheel/index.html",
     "source": "/kits/relic/clockwork-wheel/component.js",
     "slug": "clockwork-wheel",
     "pkg": "@brajesh31-dev/braj-relic-clockwork-wheel",
     "install": "npm install ./kits/relic/clockwork-wheel",
-    "tag": "braj-control",
+    "tag": "fellowship-gallop",
     "thumb": "/assets/reference-previews/slider-26.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "gallop/gallop.js"
+    }
   },
   "slider-27": {
     "licensed": false,
@@ -744,9 +803,10 @@
     "slug": "petal-trail",
     "pkg": "@brajesh31-dev/braj-orbit-petal-trail",
     "install": "npm install ./kits/orbit/petal-trail",
-    "tag": "braj-control",
+    "tag": "braj-orbit-petal-trail",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-28": {
     "licensed": false,
@@ -755,9 +815,10 @@
     "slug": "moon-dial",
     "pkg": "@brajesh31-dev/braj-orbit-moon-dial",
     "install": "npm install ./kits/orbit/moon-dial",
-    "tag": "braj-control",
+    "tag": "braj-orbit-moon-dial",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-29": {
     "licensed": false,
@@ -766,9 +827,10 @@
     "slug": "lunar-rail",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-rail",
     "install": "npm install ./kits/orbit/lunar-rail",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-rail",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-30": {
     "licensed": false,
@@ -777,9 +839,10 @@
     "slug": "gravity-compass",
     "pkg": "@brajesh31-dev/braj-orbit-gravity-compass",
     "install": "npm install ./kits/orbit/gravity-compass",
-    "tag": "braj-control",
+    "tag": "braj-orbit-gravity-compass",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "slider-31": {
     "licensed": false,
@@ -1026,15 +1089,19 @@
     }
   },
   "button-17": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/system-notice/index.html",
     "source": "/kits/lagoon/system-notice/component.js",
     "slug": "system-notice",
     "pkg": "@brajesh31-dev/braj-lagoon-system-notice",
     "install": "npm install ./kits/lagoon/system-notice",
-    "tag": "braj-control",
+    "tag": "paradise-cascade-button",
     "thumb": "/assets/reference-previews/button-17.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/button.js"
+    }
   },
   "button-18": {
     "licensed": true,
@@ -1134,15 +1201,19 @@
     "provenance": null
   },
   "button-25": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/beacon-stones/index.html",
     "source": "/kits/relic/beacon-stones/component.js",
     "slug": "beacon-stones",
     "pkg": "@brajesh31-dev/braj-relic-beacon-stones",
     "install": "npm install ./kits/relic/beacon-stones",
-    "tag": "braj-control",
+    "tag": "fellowship-send",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "send/send.js"
+    }
   },
   "button-26": {
     "licensed": false,
@@ -1151,9 +1222,10 @@
     "slug": "lunar-favorite",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-favorite",
     "install": "npm install ./kits/orbit/lunar-favorite",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-favorite",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "button-27": {
     "licensed": false,
@@ -1339,59 +1411,79 @@
     }
   },
   "hold-12": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/sky-portal/index.html",
     "source": "/kits/relic/sky-portal/component.js",
     "slug": "sky-portal",
     "pkg": "@brajesh31-dev/braj-relic-sky-portal",
     "install": "npm install ./kits/relic/sky-portal",
-    "tag": "braj-control",
+    "tag": "fellowship-gate",
     "thumb": "/assets/reference-previews/hold-12.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "gate/gate.js"
+    }
   },
   "hold-13": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/night-moth/index.html",
     "source": "/kits/relic/night-moth/component.js",
     "slug": "night-moth",
     "pkg": "@brajesh31-dev/braj-relic-night-moth",
     "install": "npm install ./kits/relic/night-moth",
-    "tag": "braj-control",
+    "tag": "fellowship-moth",
     "thumb": "/assets/reference-previews/hold-13.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "moth/moth.js"
+    }
   },
   "hold-14": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/reservoir-gate/index.html",
     "source": "/kits/relic/reservoir-gate/component.js",
     "slug": "reservoir-gate",
     "pkg": "@brajesh31-dev/braj-relic-reservoir-gate",
     "install": "npm install ./kits/relic/reservoir-gate",
-    "tag": "braj-control",
+    "tag": "fellowship-dam",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "dam/dam.js"
+    }
   },
   "hold-15": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/vault-hatch/index.html",
     "source": "/kits/relic/vault-hatch/component.js",
     "slug": "vault-hatch",
     "pkg": "@brajesh31-dev/braj-relic-vault-hatch",
     "install": "npm install ./kits/relic/vault-hatch",
-    "tag": "braj-control",
+    "tag": "fellowship-reveal",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "reveal/reveal.js"
+    }
   },
   "hold-16": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/ember-opening/index.html",
     "source": "/kits/relic/ember-opening/component.js",
     "slug": "ember-opening",
     "pkg": "@brajesh31-dev/braj-relic-ember-opening",
     "install": "npm install ./kits/relic/ember-opening",
-    "tag": "braj-control",
+    "tag": "fellowship-furnace",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "furnace/furnace.js"
+    }
   },
   "hold-17": {
     "licensed": false,
@@ -1400,9 +1492,10 @@
     "slug": "orbit-release",
     "pkg": "@brajesh31-dev/braj-orbit-orbit-release",
     "install": "npm install ./kits/orbit/orbit-release",
-    "tag": "braj-control",
+    "tag": "braj-orbit-orbit-release",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "hold-18": {
     "licensed": false,
@@ -1678,15 +1771,19 @@
     }
   },
   "choice-19": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/ivory-keys/index.html",
     "source": "/kits/relic/ivory-keys/component.js",
     "slug": "ivory-keys",
     "pkg": "@brajesh31-dev/braj-relic-ivory-keys",
     "install": "npm install ./kits/relic/ivory-keys",
-    "tag": "braj-control",
+    "tag": "fellowship-type",
     "thumb": "/assets/reference-previews/choice-19.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "type/type.js"
+    }
   },
   "choice-20": {
     "licensed": false,
@@ -1695,9 +1792,10 @@
     "slug": "lunar-picker",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-picker",
     "install": "npm install ./kits/orbit/lunar-picker",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-picker",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "choice-21": {
     "licensed": false,
@@ -1801,15 +1899,19 @@
     }
   },
   "tabs-7": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/terminal-channels/index.html",
     "source": "/kits/lagoon/terminal-channels/component.js",
     "slug": "terminal-channels",
     "pkg": "@brajesh31-dev/braj-lagoon-terminal-channels",
     "install": "npm install ./kits/lagoon/terminal-channels",
-    "tag": "braj-control",
+    "tag": "paradise-crt-tabs",
     "thumb": "/assets/reference-previews/tabs-7.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/tabs.js"
+    }
   },
   "tabs-8": {
     "licensed": true,
@@ -1859,9 +1961,10 @@
     "slug": "lunar-sectors",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-sectors",
     "install": "npm install ./kits/orbit/lunar-sectors",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-sectors",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "field-1": {
     "licensed": true,
@@ -2359,26 +2462,34 @@
     }
   },
   "step-16": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/council-stars/index.html",
     "source": "/kits/relic/council-stars/component.js",
     "slug": "council-stars",
     "pkg": "@brajesh31-dev/braj-relic-council-stars",
     "install": "npm install ./kits/relic/council-stars",
-    "tag": "braj-control",
+    "tag": "fellowship-council",
     "thumb": "/assets/reference-previews/step-16.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "council/council.js"
+    }
   },
   "step-17": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/leaf-parcels/index.html",
     "source": "/kits/relic/leaf-parcels/component.js",
     "slug": "leaf-parcels",
     "pkg": "@brajesh31-dev/braj-relic-leaf-parcels",
     "install": "npm install ./kits/relic/leaf-parcels",
-    "tag": "braj-control",
+    "tag": "fellowship-bread",
     "thumb": "/assets/reference-previews/step-17.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "bread/bread.js"
+    }
   },
   "step-18": {
     "licensed": false,
@@ -2387,9 +2498,10 @@
     "slug": "lunar-stars",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-stars",
     "install": "npm install ./kits/orbit/lunar-stars",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-stars",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "load-1": {
     "licensed": true,
@@ -2688,15 +2800,19 @@
     }
   },
   "agent-5": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/garden-statue/index.html",
     "source": "/kits/lagoon/garden-statue/component.js",
     "slug": "garden-statue",
     "pkg": "@brajesh31-dev/braj-lagoon-garden-statue",
     "install": "npm install ./kits/lagoon/garden-statue",
-    "tag": "braj-control",
+    "tag": "paradise-statue",
     "thumb": "/assets/reference-previews/agent-5.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/agent-status.js"
+    }
   },
   "agent-6": {
     "licensed": true,
@@ -2729,15 +2845,19 @@
     }
   },
   "agent-8": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/sentinel-eye/index.html",
     "source": "/kits/relic/sentinel-eye/component.js",
     "slug": "sentinel-eye",
     "pkg": "@brajesh31-dev/braj-relic-sentinel-eye",
     "install": "npm install ./kits/relic/sentinel-eye",
-    "tag": "braj-control",
+    "tag": "fellowship-eye",
     "thumb": "/assets/reference-previews/agent-8.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "eye/eye.js"
+    }
   },
   "agent-9": {
     "licensed": false,
@@ -2746,9 +2866,10 @@
     "slug": "planet-satellites",
     "pkg": "@brajesh31-dev/braj-orbit-planet-satellites",
     "install": "npm install ./kits/orbit/planet-satellites",
-    "tag": "braj-control",
+    "tag": "braj-orbit-planet-satellites",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "agent-10": {
     "licensed": false,
@@ -3281,26 +3402,34 @@
     }
   },
   "list-21": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/ring-selector/index.html",
     "source": "/kits/relic/ring-selector/component.js",
     "slug": "ring-selector",
     "pkg": "@brajesh31-dev/braj-relic-ring-selector",
     "install": "npm install ./kits/relic/ring-selector",
-    "tag": "braj-control",
+    "tag": "fellowship-refresh",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "refresh/refresh.js"
+    }
   },
   "list-22": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/sailing-deck/index.html",
     "source": "/kits/relic/sailing-deck/component.js",
     "slug": "sailing-deck",
     "pkg": "@brajesh31-dev/braj-relic-sailing-deck",
     "install": "npm install ./kits/relic/sailing-deck",
-    "tag": "braj-control",
+    "tag": "fellowship-archive",
     "thumb": null,
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "archive/archive.js"
+    }
   },
   "play-1": {
     "licensed": false,
@@ -3347,15 +3476,19 @@
     "provenance": null
   },
   "play-5": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/lagoon/cd-console/index.html",
     "source": "/kits/lagoon/cd-console/component.js",
     "slug": "cd-console",
     "pkg": "@brajesh31-dev/braj-lagoon-cd-console",
     "install": "npm install ./kits/lagoon/cd-console",
-    "tag": "braj-control",
+    "tag": "paradise-cd-dial",
     "thumb": "/assets/reference-previews/play-5.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "paradise-os-ui",
+      "sha": "f7313fae02fd3b85b599a27470e3a58c0ab0c203",
+      "sourcePath": "src/elements/cd-dial.js"
+    }
   },
   "play-6": {
     "licensed": false,
@@ -3413,15 +3546,19 @@
     "provenance": null
   },
   "play-11": {
-    "licensed": false,
+    "licensed": true,
     "preview": "/kits/relic/leaf-clock/index.html",
     "source": "/kits/relic/leaf-clock/component.js",
     "slug": "leaf-clock",
     "pkg": "@brajesh31-dev/braj-relic-leaf-clock",
     "install": "npm install ./kits/relic/leaf-clock",
-    "tag": "braj-control",
+    "tag": "fellowship-timer",
     "thumb": "/assets/reference-previews/play-11.webp",
-    "provenance": null
+    "provenance": {
+      "repo": "fellowship-ui",
+      "sha": "8b5cf2dc6e8dc90fb101355caa4acc5833bc5f2e",
+      "sourcePath": "timer/timer.js"
+    }
   },
   "play-12": {
     "licensed": false,
@@ -3441,9 +3578,10 @@
     "slug": "lunar-timer",
     "pkg": "@brajesh31-dev/braj-orbit-lunar-timer",
     "install": "npm install ./kits/orbit/lunar-timer",
-    "tag": "braj-control",
+    "tag": "braj-orbit-lunar-timer",
     "thumb": null,
-    "provenance": null
+    "provenance": null,
+    "visualReconstruction": true
   },
   "play-14": {
     "licensed": false,
