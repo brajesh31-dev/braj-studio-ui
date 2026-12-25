@@ -1,17 +1,17 @@
 # Close Focus
 
-Wide-angle optical distortion and playful chunky controls
+Eleven silent visual controls with optical distortion and tactile feedback.
 
 | Component | Source approach | Local npm command |
 | --- | --- | --- |
-| [Fisheye switch](fisheye-switch/README.md) | Original local demo | `npm install ./kits/lens/fisheye-switch` |
-| [Optical stretch](optical-stretch/README.md) | Original local demo | `npm install ./kits/lens/optical-stretch` |
-| [Optic purchase](optic-purchase/README.md) | Original local demo | `npm install ./kits/lens/optic-purchase` |
-| [Lens dispatch](lens-dispatch/README.md) | Original local demo | `npm install ./kits/lens/lens-dispatch` |
-| [Perspective confirm](perspective-confirm/README.md) | Original local demo | `npm install ./kits/lens/perspective-confirm` |
-| [Fisheye check](fisheye-check/README.md) | Original local demo | `npm install ./kits/lens/fisheye-check` |
-| [Optic privacy](optic-privacy/README.md) | Original local demo | `npm install ./kits/lens/optic-privacy` |
-| [Focal loader](focal-loader/README.md) | Original local demo | `npm install ./kits/lens/focal-loader` |
-| [Focal assistant](focal-assistant/README.md) | Original local demo | `npm install ./kits/lens/focal-assistant` |
-| [Wide type](wide-type/README.md) | Original local demo | `npm install ./kits/lens/wide-type` |
-| [Wide talk](wide-talk/README.md) | Original local demo | `npm install ./kits/lens/wide-talk` |
+| [Fisheye Switch](fisheye-switch/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/fisheye-switch` |
+| [Optical Stretch](optical-stretch/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/optical-stretch` |
+| [Optic Purchase](optic-purchase/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/optic-purchase` |
+| [Lens Dispatch](lens-dispatch/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/lens-dispatch` |
+| [Perspective Confirm](perspective-confirm/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/perspective-confirm` |
+| [Fisheye Check](fisheye-check/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/fisheye-check` |
+| [Optic Privacy](optic-privacy/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/optic-privacy` |
+| [Focal Loader](focal-loader/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/focal-loader` |
+| [Focal Assistant](focal-assistant/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/focal-assistant` |
+| [Wide Type](wide-type/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/wide-type` |
+| [Wide Talk](wide-talk/README.md) | Original wide-angle visual reconstruction | `npm install ./kits/lens/wide-talk` |
