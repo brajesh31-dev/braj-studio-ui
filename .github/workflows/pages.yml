@@ -23,6 +23,7 @@ jobs:
       - name: Verify uploaded packages and prepare Pages site
         run: |
           if test -f pages-ready.txt && grep -qx full pages-ready.txt; then
+            node tools/verify-packages.cjs .
             node tools/build-pages.cjs . _site /braj-studio-ui
           else
             node tools/build-pages.cjs . _site /braj-studio-ui --partial
