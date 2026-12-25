@@ -4,7 +4,11 @@
   "private": true,
   "description": "Interactive Braj Studio component gallery with local component packages",
   "scripts": {
-    "build:pages": "node tools/build-pages.cjs . _site /braj-studio-ui"
+    "build:pages": "node tools/build-pages.cjs . _site /braj-studio-ui",
+    "verify:packages": "node tools/verify-packages.cjs .",
+    "verify:partial": "node tools/verify-packages.cjs . --partial"
   },
-  "engines": {"node": ">=22"}
+  "engines": {
+    "node": ">=22"
+  }
 }
