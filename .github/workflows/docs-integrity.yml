@@ -1,0 +1,29 @@
+name: Documentation integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'SECURITY.md'
+      - 'SUPPORT.md'
+      - 'CONTRIBUTING.md'
+      - 'CODE_OF_CONDUCT.md'
+      - 'CHANGELOG.md'
+      - 'docs/**'
+      - 'kits/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/pull_request_template.md'
+      - 'tools/verify-docs.py'
+      - '.github/workflows/docs-integrity.yml'
+permissions:
+  contents: read
+jobs:
+  review-documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check actual partial source inventory and maintained links
+        run: python3 tools/verify-docs.py .
