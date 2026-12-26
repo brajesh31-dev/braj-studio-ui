@@ -1,6 +1,6 @@
 # Verification and release evidence
 
-Current source baseline has 137 complete standalone packages and 116 preview-only catalog entries. The latest recorded historical Pages deployment was run 51707746091 for commit 84cf07fbf529bdc2eca2af7e87fc8d43a400ad67 (125 ready packages). Docs and future source updates must not use past success as current release proof.
+Current source baseline has 137 complete standalone packages and 116 preview-only catalog entries. The historical Pages deployment was run 51707746091 for commit 84cf07fbf529bdc2eca2af7e87fc8d43a400ad67 (125 ready packages). The current verified deployment is [run 51949873589](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51949873589) at `610ee0b491e5508f8618eb3d21713b4b49ba7015`: all 137 complete packages passed offline checks, 116 remained preview-only, 47 canonical route URLs were generated, and desktop/mobile Playwright tests passed for portfolio navigation, search, six standalone registrations and three keyboard state changes. The public manifest matched the exact built artifact bytes. Docs and future source updates must not use past success as current release proof.
 
 ## Existing commands
 
