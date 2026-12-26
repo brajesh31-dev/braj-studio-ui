@@ -1,0 +1,447 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "5387c74212cf7ec60cc246488f97661acb52108f",
+  "scope": "Owner-confirmed independently original software only; all attributed and uncertain implementations excluded",
+  "controls": [
+    {
+      "id": "glass--acrylic-segments",
+      "kit": "glass",
+      "slug": "acrylic-segments",
+      "catalogId": "tabs-9",
+      "name": "Acrylic segments",
+      "tag": "braj-glass-acrylic-segments",
+      "description": "Switch between real panels with an animated selected state.",
+      "sha256": "f986e0d1dfda1d107ab31e86d5a66c54664c9391dc9d963821dc3bcdd8b32acf"
+    },
+    {
+      "id": "glass--cell-stack",
+      "kit": "glass",
+      "slug": "cell-stack",
+      "catalogId": "load-12",
+      "name": "Cell stack",
+      "tag": "braj-glass-cell-stack",
+      "description": "Start, pause and reset an explicit local progress demonstration.",
+      "sha256": "f56353e346ad7167bfb82496ff12915223db5913faa5594f9fe2b2af762a4b2f"
+    },
+    {
+      "id": "glass--clear-dome-check",
+      "kit": "glass",
+      "slug": "clear-dome-check",
+      "catalogId": "choice-15",
+      "name": "Clear dome check",
+      "tag": "braj-glass-clear-dome-check",
+      "description": "Choose an option, with native keyboard semantics and visual feedback.",
+      "sha256": "140c3e670149a0d2f278e89ce9e80547a222d419b6ddc02fa9dfaf234fa0371b"
+    },
+    {
+      "id": "glass--clear-field",
+      "kit": "glass",
+      "slug": "clear-field",
+      "catalogId": "field-16",
+      "name": "Clear field",
+      "tag": "braj-glass-clear-field",
+      "description": "Editable input with local validation and visible interaction states.",
+      "sha256": "90c73b7c71e921f3ec2eb946c4a92a133677ec760800bb8f9c9b0891c73cc38f"
+    },
+    {
+      "id": "glass--click-track",
+      "kit": "glass",
+      "slug": "click-track",
+      "catalogId": "slider-21",
+      "name": "Click track",
+      "tag": "braj-glass-click-track",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "652d1b2c02ba67d0e9244e64cb9d33a0a74c67e4c9792d953e1001147378ade2"
+    },
+    {
+      "id": "glass--crystal-counter",
+      "kit": "glass",
+      "slug": "crystal-counter",
+      "catalogId": "step-14",
+      "name": "Crystal counter",
+      "tag": "braj-glass-crystal-counter",
+      "description": "Increment, decrement or rate within a defined range.",
+      "sha256": "4e38a4c22c0f7e5643b64e972be3aa4c2e31169caf8ae78b2655c76a6cb7784f"
+    },
+    {
+      "id": "glass--iridescent-pass",
+      "kit": "glass",
+      "slug": "iridescent-pass",
+      "catalogId": "button-23",
+      "name": "Iridescent pass",
+      "tag": "braj-glass-iridescent-pass",
+      "description": "A responsive action with visual anticipation, impact and confirmation.",
+      "sha256": "f560125eefcafd4544fb701802d2567e4f10eaa60ab0a5c447b71ebd4435476a"
+    },
+    {
+      "id": "glass--lenticular-disc",
+      "kit": "glass",
+      "slug": "lenticular-disc",
+      "catalogId": "choice-16",
+      "name": "Lenticular disc",
+      "tag": "braj-glass-lenticular-disc",
+      "description": "Choose an option, with native keyboard semantics and visual feedback.",
+      "sha256": "953118d216836ac6c710ec31bca1fd4d98361ed176ae7aa7130c471f0c1c3ad1"
+    },
+    {
+      "id": "glass--liquid-paddle",
+      "kit": "glass",
+      "slug": "liquid-paddle",
+      "catalogId": "slider-20",
+      "name": "Liquid paddle",
+      "tag": "braj-glass-liquid-paddle",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "a80dc3db8c1c9d61cc24ce3a5428ba15a654ea6986bd8ed1d9d30559aff4c3f3"
+    },
+    {
+      "id": "glass--orbit-wheel",
+      "kit": "glass",
+      "slug": "orbit-wheel",
+      "catalogId": "load-14",
+      "name": "Orbit wheel",
+      "tag": "braj-glass-orbit-wheel",
+      "description": "Start, pause and reset an explicit local progress demonstration.",
+      "sha256": "a8074bab0ec6c72f19b7f3256368e9a74f2f3a9b379f98775ebd8d8115886401"
+    },
+    {
+      "id": "glass--refraction-ruler",
+      "kit": "glass",
+      "slug": "refraction-ruler",
+      "catalogId": "slider-19",
+      "name": "Refraction ruler",
+      "tag": "braj-glass-refraction-ruler",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "b8c83a3abcaf4b97c5ddc9070aad54db199cdb0fbbf8c026568d947221cd3cba"
+    },
+    {
+      "id": "glass--shining-rod",
+      "kit": "glass",
+      "slug": "shining-rod",
+      "catalogId": "load-13",
+      "name": "Shining rod",
+      "tag": "braj-glass-shining-rod",
+      "description": "Start, pause and reset an explicit local progress demonstration.",
+      "sha256": "b665be71b87181d0d75749590d535d94b867bd483af38cf2499084fab01814be"
+    },
+    {
+      "id": "lens--fisheye-check",
+      "kit": "lens",
+      "slug": "fisheye-check",
+      "catalogId": "choice-21",
+      "name": "Fisheye Check",
+      "tag": "braj-lens-fisheye-check",
+      "description": "Choose an option, with native keyboard semantics and visual feedback.",
+      "sha256": "1898c162ef03ec6f34a1b08f1ff0b2a33264605ee14e54ccb9b509646d0ed4da"
+    },
+    {
+      "id": "lens--fisheye-switch",
+      "kit": "lens",
+      "slug": "fisheye-switch",
+      "catalogId": "toggle-29",
+      "name": "Fisheye Switch",
+      "tag": "braj-lens-fisheye-switch",
+      "description": "A two-state mechanism. Toggle it and watch the physical scene respond.",
+      "sha256": "8063a97bee2ccb84f418568070677f7618567511874a085b70ebd63e0640331e"
+    },
+    {
+      "id": "lens--focal-assistant",
+      "kit": "lens",
+      "slug": "focal-assistant",
+      "catalogId": "agent-10",
+      "name": "Focal Assistant",
+      "tag": "braj-lens-focal-assistant",
+      "description": "Select a simulated state; the visual scene reacts to it.",
+      "sha256": "d2d75ef38120dbd5eb67dd44299859f1bdffc47877335e635ed118d68ce18c67"
+    },
+    {
+      "id": "lens--focal-loader",
+      "kit": "lens",
+      "slug": "focal-loader",
+      "catalogId": "load-17",
+      "name": "Focal Loader",
+      "tag": "braj-lens-focal-loader",
+      "description": "Start, pause and reset an explicit local progress demonstration.",
+      "sha256": "a2da79da3f0bf2a718d584ac6203366e84134a4cfe74c70ba2f6e12e559f9c9b"
+    },
+    {
+      "id": "lens--lens-dispatch",
+      "kit": "lens",
+      "slug": "lens-dispatch",
+      "catalogId": "button-28",
+      "name": "Lens Dispatch",
+      "tag": "braj-lens-lens-dispatch",
+      "description": "A responsive action with visual anticipation, impact and confirmation.",
+      "sha256": "78ea58ec3f1013a5aa2dccec16f8227deb600fa66e4f519b5cde51e84885e693"
+    },
+    {
+      "id": "lens--optic-privacy",
+      "kit": "lens",
+      "slug": "optic-privacy",
+      "catalogId": "field-19",
+      "name": "Optic Privacy",
+      "tag": "braj-lens-optic-privacy",
+      "description": "Editable input with local validation and visible interaction states.",
+      "sha256": "2495c69a9ad3808c250b4961e4fbb8548a6e689f036436dfb5abbae7beaf0654"
+    },
+    {
+      "id": "lens--optic-purchase",
+      "kit": "lens",
+      "slug": "optic-purchase",
+      "catalogId": "button-27",
+      "name": "Optic Purchase",
+      "tag": "braj-lens-optic-purchase",
+      "description": "A responsive action with visual anticipation, impact and confirmation.",
+      "sha256": "21db21f121107003723c4b93dd2fd5afe1a350116b8316a5f276611fff34a700"
+    },
+    {
+      "id": "lens--optical-stretch",
+      "kit": "lens",
+      "slug": "optical-stretch",
+      "catalogId": "slider-31",
+      "name": "Optical Stretch",
+      "tag": "braj-lens-optical-stretch",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "02b7605e2dcd889ba70ede49865500ebeec3654065a170c1758d61820e415bbf"
+    },
+    {
+      "id": "lens--perspective-confirm",
+      "kit": "lens",
+      "slug": "perspective-confirm",
+      "catalogId": "hold-18",
+      "name": "Perspective Confirm",
+      "tag": "braj-lens-perspective-confirm",
+      "description": "Hold to confirm. Release early to cancel without changing the value.",
+      "sha256": "aa9b11db019cfbea4761761f8e0a61413ad91b8e30a74c1f95a9186b133e571f"
+    },
+    {
+      "id": "lens--wide-talk",
+      "kit": "lens",
+      "slug": "wide-talk",
+      "catalogId": "play-14",
+      "name": "Wide Talk",
+      "tag": "braj-lens-wide-talk",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "ca344c2975c4aae41c62b00ad6bd93a5c04538f0011c39a34a26cfa2b7322398"
+    },
+    {
+      "id": "lens--wide-type",
+      "kit": "lens",
+      "slug": "wide-type",
+      "catalogId": "note-15",
+      "name": "Wide Type",
+      "tag": "braj-lens-wide-type",
+      "description": "Trigger a local message, dialog or hint, then dismiss it.",
+      "sha256": "a1d292ecceef7062c7ae40bdb58a9649f932c22bba7d503bcb90714d348c872a"
+    },
+    {
+      "id": "object--brass-flame",
+      "kit": "object",
+      "slug": "brass-flame",
+      "catalogId": "play-10",
+      "name": "Brass Flame",
+      "tag": "braj-object-brass-flame",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "96b11b49e8f70cc14e713884f767bf568ea96e8b0264615e85fbdd722181392a"
+    },
+    {
+      "id": "object--disc-player",
+      "kit": "object",
+      "slug": "disc-player",
+      "catalogId": "play-8",
+      "name": "Disc Player",
+      "tag": "braj-object-disc-player",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "8d90fbf34a1c1e8df72f03dab4a03bdac1c188b7cb663736d72a04eecabf46c9"
+    },
+    {
+      "id": "object--foil-collector",
+      "kit": "object",
+      "slug": "foil-collector",
+      "catalogId": "play-9",
+      "name": "Foil Collector",
+      "tag": "braj-object-foil-collector",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "43089b776e7c9897c5a453ac5a65f5dd3ce2bb67aab1b4e2ba34febfe41dc1aa"
+    },
+    {
+      "id": "object--instant-snapshot",
+      "kit": "object",
+      "slug": "instant-snapshot",
+      "catalogId": "play-7",
+      "name": "Instant Snapshot",
+      "tag": "braj-object-instant-snapshot",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "bf731e1aba5791f2ad9976083feeecea2c61a4e6472018ba4d460f20856ccedb"
+    },
+    {
+      "id": "object--mechanical-key",
+      "kit": "object",
+      "slug": "mechanical-key",
+      "catalogId": "button-24",
+      "name": "Mechanical Key",
+      "tag": "braj-object-mechanical-key",
+      "description": "A responsive action with visual anticipation, impact and confirmation.",
+      "sha256": "b98af17917a5c17787a7eed30526b7a96ece2b196613d9f9f2279792bd37cdfa"
+    },
+    {
+      "id": "object--pocket-recorder",
+      "kit": "object",
+      "slug": "pocket-recorder",
+      "catalogId": "play-6",
+      "name": "Pocket Recorder",
+      "tag": "braj-object-pocket-recorder",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "2bfd3acb165abea84c29976657f5b030bf75e4db7a56895b84aab9b6b5a0242a"
+    },
+    {
+      "id": "object--seal-press",
+      "kit": "object",
+      "slug": "seal-press",
+      "catalogId": "hold-10",
+      "name": "Seal Press",
+      "tag": "braj-object-seal-press",
+      "description": "Hold to confirm. Release early to cancel without changing the value.",
+      "sha256": "5418c7ce04763e0cbcc22086ca973b73a848f75855a3f4248e21a3aae47459ec"
+    },
+    {
+      "id": "orbit--gravity-compass",
+      "kit": "orbit",
+      "slug": "gravity-compass",
+      "catalogId": "slider-30",
+      "name": "Gravity compass",
+      "tag": "braj-orbit-gravity-compass",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "25d77a60ce396d419270eec692ab8ca7247e62cc80f57c306be067967e0481a3"
+    },
+    {
+      "id": "orbit--jelly-constellation",
+      "kit": "orbit",
+      "slug": "jelly-constellation",
+      "catalogId": "toggle-27",
+      "name": "Jelly constellation",
+      "tag": "braj-orbit-jelly-constellation",
+      "description": "A two-state mechanism. Toggle it and watch the physical scene respond.",
+      "sha256": "8bb33f175b9fd16352850de42a9d97bde5fa7df6fd6fadc9dbeae9a569b8cbeb"
+    },
+    {
+      "id": "orbit--lunar-dust",
+      "kit": "orbit",
+      "slug": "lunar-dust",
+      "catalogId": "toggle-28",
+      "name": "Lunar dust",
+      "tag": "braj-orbit-lunar-dust",
+      "description": "A two-state mechanism. Toggle it and watch the physical scene respond.",
+      "sha256": "dea076b25286c64a62d41fbe1e08780d39a461952ec6783ffd1ddafbd98838e9"
+    },
+    {
+      "id": "orbit--lunar-favorite",
+      "kit": "orbit",
+      "slug": "lunar-favorite",
+      "catalogId": "button-26",
+      "name": "Lunar favorite",
+      "tag": "braj-orbit-lunar-favorite",
+      "description": "A responsive action with visual anticipation, impact and confirmation.",
+      "sha256": "4fbe1b355b774f06145a244930e4f5da7734ae6473c041302c3d1abe8a42164d"
+    },
+    {
+      "id": "orbit--lunar-picker",
+      "kit": "orbit",
+      "slug": "lunar-picker",
+      "catalogId": "choice-20",
+      "name": "Lunar picker",
+      "tag": "braj-orbit-lunar-picker",
+      "description": "Choose an option, with native keyboard semantics and visual feedback.",
+      "sha256": "09cde91f79928e59cfe3a3138a8a22c8be24a89713ce8ecfc3016242a20d7de4"
+    },
+    {
+      "id": "orbit--lunar-rail",
+      "kit": "orbit",
+      "slug": "lunar-rail",
+      "catalogId": "slider-29",
+      "name": "Lunar rail",
+      "tag": "braj-orbit-lunar-rail",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "765e5a47983c701b0f1cdbf2fd66603203022905fae445149481675b0cac0b77"
+    },
+    {
+      "id": "orbit--lunar-sectors",
+      "kit": "orbit",
+      "slug": "lunar-sectors",
+      "catalogId": "tabs-11",
+      "name": "Lunar sectors",
+      "tag": "braj-orbit-lunar-sectors",
+      "description": "Switch between real panels with an animated selected state.",
+      "sha256": "6007a293a73c7f0d5750911250bf76847f196e45843625b5f25e929fa124fc43"
+    },
+    {
+      "id": "orbit--lunar-stars",
+      "kit": "orbit",
+      "slug": "lunar-stars",
+      "catalogId": "step-18",
+      "name": "Lunar stars",
+      "tag": "braj-orbit-lunar-stars",
+      "description": "Increment, decrement or rate within a defined range.",
+      "sha256": "ee58e60fee178d6041f8d10f1f1726dc8dc3bd3a790e0df778f004e629768546"
+    },
+    {
+      "id": "orbit--lunar-timer",
+      "kit": "orbit",
+      "slug": "lunar-timer",
+      "catalogId": "play-13",
+      "name": "Lunar timer",
+      "tag": "braj-orbit-lunar-timer",
+      "description": "An operable local object with visual state, timing, or controls.",
+      "sha256": "e00e491ade2f391174f0b64b0927129d3a7c22c4879aaa88600037fbacee109d"
+    },
+    {
+      "id": "orbit--moon-dial",
+      "kit": "orbit",
+      "slug": "moon-dial",
+      "catalogId": "slider-28",
+      "name": "Moon dial",
+      "tag": "braj-orbit-moon-dial",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "5ad1009ce5cb3d22a4742c109b3e99daec6361bbbe140a5e75a07a190cff1db8"
+    },
+    {
+      "id": "orbit--orbit-release",
+      "kit": "orbit",
+      "slug": "orbit-release",
+      "catalogId": "hold-17",
+      "name": "Orbit release",
+      "tag": "braj-orbit-orbit-release",
+      "description": "Hold to confirm. Release early to cancel without changing the value.",
+      "sha256": "626f5d32e013ebac6148ba4f817932bd337fa155f10708aca67afe2b32ace7f0"
+    },
+    {
+      "id": "orbit--petal-orbit",
+      "kit": "orbit",
+      "slug": "petal-orbit",
+      "catalogId": "toggle-26",
+      "name": "Petal orbit",
+      "tag": "braj-orbit-petal-orbit",
+      "description": "A two-state mechanism. Toggle it and watch the physical scene respond.",
+      "sha256": "f93083a26194ba61b6e5c46bdc76f23ba7a1a03e0974e384d6aca449fa3fc9ac"
+    },
+    {
+      "id": "orbit--petal-trail",
+      "kit": "orbit",
+      "slug": "petal-trail",
+      "catalogId": "slider-27",
+      "name": "Petal trail",
+      "tag": "braj-orbit-petal-trail",
+      "description": "A direct-manipulation value control with live feedback and a bounded range.",
+      "sha256": "7f9d10291f47461f9a230179a04bb7890811510f905d50c6f777646b46cc8e1b"
+    },
+    {
+      "id": "orbit--planet-satellites",
+      "kit": "orbit",
+      "slug": "planet-satellites",
+      "catalogId": "agent-9",
+      "name": "Planet satellites",
+      "tag": "braj-orbit-planet-satellites",
+      "description": "Select a simulated state; the visual scene reacts to it.",
+      "sha256": "7fe61bc86db8b0e3d15dda77daa084ec42d566a14d4a66f2ed32204fce824ccb"
+    }
+  ]
+}
