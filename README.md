@@ -2,126 +2,144 @@
 
 **An independent creative-technology portfolio and visual component library by Brajesh Kumar.**
 
-[Visit the live GitHub Pages portfolio](https://brajesh31-dev.github.io/braj-studio-ui/) · [Browse controls](https://brajesh31-dev.github.io/braj-studio-ui/components) · [Reference and interaction audit](docs/reference-audit.md)
+[Visit the portfolio](https://brajesh31-dev.github.io/braj-studio-ui/) · [Component index](https://brajesh31-dev.github.io/braj-studio-ui/components/) · [Reference audit](docs/reference-audit.md) · [Source inventory](kits/README.md)
 
 ![Original BRAJ illustrated homepage](assets/braj-hero.png)
 
-## Table of contents
+## Contents
 
-- [Overview](#overview)
+- [Overview and source status](#overview-and-source-status)
 - [Portfolio routes](#portfolio-routes)
-- [The component catalog](#the-component-catalog)
-- [Local setup](#local-setup)
-- [Independent packages](#independent-packages)
-- [Interaction and accessibility](#interaction-and-accessibility)
+- [Themed component catalog](#themed-component-catalog)
+- [Getting started](#getting-started)
+- [Using standalone components](#using-standalone-components)
+- [Architecture and accessibility](#architecture-and-accessibility)
 - [Testing and deployment](#testing-and-deployment)
-- [Attribution and licenses](#attribution-and-licenses)
-- [Privacy and safety](#privacy-and-safety)
+- [Provenance and distribution](#provenance-and-distribution)
+- [Privacy and security](#privacy-and-security)
+- [Maintaining the project](#maintaining-the-project)
 
-## Overview
+## Overview and source status
 
-BRAJ Studio groups interactive experiments by four portfolio rooms: Interfaces, Worlds, Tech Demos and Games. The homepage uses original letter artwork, staged entry, per-letter hover markers and direct room navigation. Each room has an illustrated overview, hover/focus selection, a fully native scrolling project reel, progressive reveals, scroll-dependent parallax and a visible reading-progress indicator. Project pages combine an introductory visual stage, narrative chapters, a progress-aware bottom rail and relevant controls. The portfolio also includes a guided five-project route, index, methodology, about and contact pages.
+Braj Studio groups interactive visual experiments by four portfolio rooms. Original letter illustrations, per-letter hover, staged room entry, native scrolling, page reveals and project rails create an illustrated creative-technology experience. It is an independent reference-inspired portfolio, not an exact source copy of another artist's site. Its component index groups real controls and preview prototypes by category and theme.
 
-The local component inventory comprises 253 independently structured controls in 21 themed kits. GitHub Pages is published incrementally as each package's actual files arrive and pass the build gate; incomplete public packages are explicitly labelled preview-only. The local inventory count is not the current public package count.
+| Measure | Audited status |
+| --- | ---: |
+| Catalog records | 253 |
+| Theme kits | 21 |
+| Complete standalone source folders at public baseline 96e24e8 | 137 |
+| Preview-only / absent complete standalone source | 116 |
+| Complete attributed upstream visual packages | 82 |
+| Complete separate visual reconstruction packages | 55 |
+| Public registry releases asserted | 0 |
+
+The most recent recorded Pages baseline was 125 complete packages (commit 84cf07fbf529bdc2eca2af7e87fc8d43a400ad67, [run 51707746091](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51707746091)). Current source counts are independently based on complete manifest-required files; a Pages deployment may lag source. An inventory entry, historic observation, preview card or package name does **not** establish public standalone availability. The remaining 116 entries are deliberately treated as preview-only here.
 
 ## Portfolio routes
 
-- [Interfaces](https://brajesh31-dev.github.io/braj-studio-ui/interfaces/) – themed visual systems and component sets.
-- [Worlds](https://brajesh31-dev.github.io/braj-studio-ui/worlds/) – illustrated environments and layered experiments.
-- [Tech Demos](https://brajesh31-dev.github.io/braj-studio-ui/tech-demos/) – standalone functional mechanisms and tools.
-- [Games](https://brajesh31-dev.github.io/braj-studio-ui/games/) – interactive visual studies.
-- [See five](https://brajesh31-dev.github.io/braj-studio-ui/project/ink?five) – guided preview.
-- [Components](https://brajesh31-dev.github.io/braj-studio-ui/components/) – all themed, categorized and searchable component records.
-- [Index](https://brajesh31-dev.github.io/braj-studio-ui/#index), [How I Work](https://brajesh31-dev.github.io/braj-studio-ui/how-i-work/), [About](https://brajesh31-dev.github.io/braj-studio-ui/about/) and [Contact](https://brajesh31-dev.github.io/braj-studio-ui/contact/).
+![Illustrated room overview](assets/rooms.png)
 
-## The component catalog
+| Route | Purpose |
+| --- | --- |
+| [Interfaces](https://brajesh31-dev.github.io/braj-studio-ui/interfaces/) | Visual systems, controls and themed collections |
+| [Worlds](https://brajesh31-dev.github.io/braj-studio-ui/worlds/) | Illustrated layered environments |
+| [Tech Demos](https://brajesh31-dev.github.io/braj-studio-ui/tech-demos/) | Functional mechanisms and experiments |
+| [Games](https://brajesh31-dev.github.io/braj-studio-ui/games/) | Local interactive studies |
+| [Guided five](https://brajesh31-dev.github.io/braj-studio-ui/project/ink?five) | Five-project preview route |
+| [Components](https://brajesh31-dev.github.io/braj-studio-ui/components/) | Searchable catalog and available source links |
+| [Index](https://brajesh31-dev.github.io/braj-studio-ui/#index) | Rooms and project index |
+| [How I Work](https://brajesh31-dev.github.io/braj-studio-ui/how-i-work/) | Methodology and sample trace |
+| [About](https://brajesh31-dev.github.io/braj-studio-ui/about/) / [Contact](https://brajesh31-dev.github.io/braj-studio-ui/contact/) | Portfolio and explicit contact composition |
 
-Each kit has its own directory and local installation commands. The counts describe the full intended inventory. See the live gallery for whether a specific independent source package is currently uploaded.
+## Themed component catalog
 
-| Kit | Component count | Visual direction |
-| --- | ---: | --- |
-| [Rumble Press](kits/loud/README.md) | 24 | Bold ink, halftone and print impacts |
-| [Kinetic Ink](kits/ink/README.md) | 30 | Spring-driven manga motion |
-| [Ink Parade](kits/jazz/README.md) | 11 | Playful hand-drawn mechanical cartoons |
-| [Token Arcade](kits/capsule/README.md) | 6 | Translucent tokens and playful capsule mechanisms |
-| [Prism Duel](kits/prism/README.md) | 12 | Split energy fields and color collisions |
-| [Zine Frequency](kits/zine/README.md) | 12 | Cut paper, rough tape and analog signal objects |
-| [Bit Borough](kits/bit/README.md) | 6 | Pixel art rooms and little living sprites |
-| [Tideglass](kits/aqua/README.md) | 9 | Glass, moving water and miniature aquatic scenes |
-| [Coinrail](kits/arcade/README.md) | 7 | Arcade rails, bumpers and lacquered hardware |
-| [Neon Titan](kits/titan/README.md) | 16 | Cinematic night-time city indicators |
-| [Sunset OS](kits/lagoon/README.md) | 7 | Retro computing and sunlit optical textures |
-| [Sand Ritual](kits/sand/README.md) | 4 | Tactile grain, ripples and smooth stone forms |
-| [Grove Studio](kits/grove/README.md) | 4 | Fruit hues, playful tactile produce and produce labels |
-| [Threadline](kits/thread/README.md) | 8 | Fashion hardware, stitching, and woven straps |
-| [Pulse Motion](kits/pulse/README.md) | 14 | Animated signal effects and unconventional states |
-| [Spectral Glass](kits/glass/README.md) | 12 | Clear plastic, shimmering foil and acrylic edges |
-| [Orbit Loom](kits/orbit/README.md) | 14 | Luminous particles, botanical orbits and celestial patterns |
-| [Orbital Console](kits/pilot/README.md) | 11 | Retro flight instruments, switches and mechanical feedback |
-| [Relic Realm](kits/relic/README.md) | 28 | Hand-made fantasy archive objects |
-| [Close Focus](kits/lens/README.md) | 11 | Wide-angle optical distortion and playful chunky controls |
-| [Object Atelier](kits/object/README.md) | 7 | Tactile everyday devices, warm material surfaces |
+Counts come from actual required files at the source baseline, not total records or visual thumbnails. The kit directories contain independently attributed or reconstructed visuals. No new components were added by these documentation changes.
 
-## Local setup
+| Kit | Catalog | Complete | Preview | Attributed | Reconstruction | Visual direction |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [Rumble Press](kits/loud/README.md) | 24 | 13 | 11 | 12 | 1 | Bold ink, halftone and print impacts |
+| [Kinetic Ink](kits/ink/README.md) | 30 | 30 | 0 | 30 | 0 | Spring-driven manga motion |
+| [Ink Parade](kits/jazz/README.md) | 11 | 11 | 0 | 11 | 0 | Playful hand-drawn mechanical cartoons |
+| [Token Arcade](kits/capsule/README.md) | 6 | 0 | 6 | 0 | 0 | Translucent tokens and playful capsule mechanisms |
+| [Prism Duel](kits/prism/README.md) | 12 | 0 | 12 | 0 | 0 | Split energy fields and color collisions |
+| [Zine Frequency](kits/zine/README.md) | 12 | 5 | 7 | 0 | 5 | Cut paper, rough tape and analog signal objects |
+| [Tideglass](kits/aqua/README.md) | 9 | 0 | 9 | 0 | 0 | Glass, moving water and miniature aquatic scenes |
+| [Coinrail](kits/arcade/README.md) | 7 | 0 | 7 | 0 | 0 | Arcade rails, bumpers and lacquered hardware |
+| [Neon Titan](kits/titan/README.md) | 16 | 1 | 15 | 0 | 1 | Cinematic night-time city indicators |
+| [Sunset OS](kits/lagoon/README.md) | 7 | 7 | 0 | 7 | 0 | Retro computing and sunlit optical textures |
+| [Sand Ritual](kits/sand/README.md) | 4 | 4 | 0 | 4 | 0 | Tactile grain, ripples and smooth stone forms |
+| [Grove Studio](kits/grove/README.md) | 4 | 4 | 0 | 4 | 0 | Fruit hues, playful tactile produce and produce labels |
+| [Threadline](kits/thread/README.md) | 8 | 8 | 0 | 8 | 0 | Fashion hardware, stitching, and woven straps |
+| [Pulse Motion](kits/pulse/README.md) | 14 | 0 | 14 | 0 | 0 | Animated signal effects and unconventional states |
+| [Orbital Console](kits/pilot/README.md) | 11 | 0 | 11 | 0 | 0 | Retro flight instruments, switches and mechanical feedback |
+| [Relic Realm](kits/relic/README.md) | 28 | 4 | 24 | 0 | 4 | Hand-made fantasy archive objects |
+| [Orbit Loom](kits/orbit/README.md) | 14 | 14 | 0 | 0 | 14 | Luminous particles, botanical orbits and celestial patterns |
+| [Close Focus](kits/lens/README.md) | 11 | 11 | 0 | 0 | 11 | Eleven silent visual controls with optical distortion and tactile feedback. |
+| [Spectral Glass](kits/glass/README.md) | 12 | 12 | 0 | 0 | 12 | Clear plastic, shimmering foil and acrylic edges |
+| [Bit Borough](kits/bit/README.md) | 6 | 6 | 0 | 6 | 0 | Pixel art rooms and little living sprites |
+| [Object Atelier](kits/object/README.md) | 7 | 7 | 0 | 0 | 7 | Seven independent, completely silent interactive physical-object studies. |
 
-Clone the public repository and navigate to its root.
+![Original material studies](assets/control-materials.png)
+
+## Getting started
+
+Use Node.js 22 or newer and npm. The root package is private and has no dependency installation step for the static build.
 
 ```bash
 git clone https://github.com/brajesh31-dev/braj-studio-ui.git
 cd braj-studio-ui
+npm run verify:partial
 npm run build:pages -- --partial
 ```
 
-Use the partial flag until all source folders and assets have been fully uploaded. The strict build without the flag is the final-release gate. For local review, serve the generated `_site` directory at the configured project path or serve the repository root for a standalone package. For example, open the live Pages URL for the complete routed experience. The browser components do not require React, a framework runtime or an application server.
+The partial verifier checks actual offline npm pack contents for complete packages and reports skipped records. The build produces _site and rewrites the project base path to /braj-studio-ui. Serve the **repository root** to view standalone HTML directly. To preview _site with its project mount path, consult the [installation guide](docs/installation.md); the generated root is not an ordinary site-root URL. Never run strict full validation as if 253 source folders had arrived: it must fail while required files are missing.
 
-## Independent packages
+## Using standalone components
 
-Each component uses a standalone directory, a component-specific JavaScript module or script, an HTML preview, a README and package metadata. Original reconstructions also include a separate style sheet; attributed upstream packages retain the visual styles and art through their original component file, plus licensing and font notices where needed.
+The unit of reuse is an existing complete directory. Its README provides actual element tag and sample markup, the package manifest specifies files and script entrypoint, and relevant upstream notices remain intact. Local paths install for inspection in an authorized checkout; private manifests are not public package coordinates or a blanket license. Existing upstream scripts and reconstructed elements can differ in attributes, CSS and registration behavior. Read [integration](docs/integration.md) before embedding rather than treating all controls as a single framework API.
 
 ```text
 kits/
-  <kit>/
+  manifest.json
+  <theme>/
     README.md
-    <component>/
+    <complete-component>/
       README.md
       component.js
       index.html
       package.json
-      style.css           # original reconstructions
-      LICENSE-UPSTREAM.txt # where an upstream license applies
+      style.css             # where applicable
+      LICENSE-UPSTREAM.txt  # where applicable
 ```
 
-Example local installs, from the repository root:
+Examples of complete source paths: [Ink Surge](kits/ink/ink-surge/README.md), [Petal Orbit](kits/orbit/petal-orbit/README.md), [Pocket Recorder](kits/object/pocket-recorder/README.md). The latter two reconstructions remain UNLICENSED in their manifests; available for review is not permission to redistribute.
 
-```bash
-npm install ./kits/ink/ink-surge
-npm install ./kits/orbit/petal-orbit
-npm install ./kits/object/pocket-recorder
-```
+## Architecture and accessibility
 
-These commands install local folders, not a public npm registry package. Read the specific component README before embedding the custom element: each defines its own tag and may have a distinct input or property API.
+![Project previews](assets/project-previews.png)
 
-## Interaction and accessibility
+The gallery combines a classic-script catalog, manifest-backed source mapping, shared fallback controls, static CSS and a route-rendering application. Available demos may appear in an isolated same-origin iframe; unresolved records use preview-only behavior. The Pages builder rewrites paths and supplies static route entry pages for direct navigation/refresh. This documentation does not alter the runtime, art, gallery styling or package files.
 
-The gallery is not just a collection of pictures. Each ready package implements actual local input state, such as selection, progress, confirmation, ranking, search, sorting or disclosure. Keyboard-friendly controls, live areas and ARIA state are used where supported by the visual runtime. Some GPU-dependent legacy components have documented fallbacks; some motion-only interactions still require closer pointer or animation comparison. Reduced-motion preferences are honored by original components and should be respected by consuming applications.
-
-The [detailed reference audit](docs/reference-audit.md) records individual provenance and observed behavior for all 253 components. It distinguishes an observed state change from an attempted interaction, notes remaining limitations and does not claim pixel-perfect parity.
+Accessibility is behavior, not a declaration. Real keyboard focus, labels, motion preferences, responsive overflow, selected states and cancellation should be tested per control. Historical results in the [audit](docs/reference-audit.md) distinguish observed changes and unresolved gestures; neither attribution nor syntax tests prove full fidelity or screen reader conformance. See [architecture](docs/architecture.md) and [accessibility](docs/accessibility.md).
 
 ## Testing and deployment
 
-Each independent package exposes JavaScript syntax checks. The GitHub Pages build verifies the expected inventory, every nested required package file, syntax and generated route paths. The full-release workflow also runs offline npm pack validation for all 253 packages. The current local verification found all 253 pack content lists complete. GitHub Actions deploys the verified source snapshot; a release marker triggers staged deployments. This keeps the public homepage available while the remaining source files are uploaded.
+Run the available partial checks; inspect verified and skipped counts. Full validation is gated until all required files exist. GitHub Pages has a manual workflow and push marker, and historical success does not automatically transfer to a newer commit. Record commit/run URLs and verify actual deployed results before claiming live. See [testing](docs/testing.md) for exact current gates and gaps. No pipeline publishes packages or release artifacts merely because documentation is changed.
 
-The main branch is the repository's integration branch. Actual changes are committed one file at a time. No registry release is claimed unless independently verified.
+## Provenance and distribution
 
-## Attribution and licenses
+The visual reference is [Fink the Artist](https://finktheartist.tech/) by Justin Finkelman. This project is independent and not endorsed by the reference artist. Attributed upstream code retains original copyright, source revision and applicable MIT notice; original BRAJ branding and other authored visuals are separate. Independent visual reconstructions are not identical upstream files and are not promoted to verified redistributable originals solely by this label. Current complete reconstruction manifests are UNLICENSED. The portfolio as a whole has no blanket license grant. Review per-file provenance and rights before any distribution.
 
-The public reference portfolio is [Fink the Artist](https://finktheartist.tech/), by Justin Finkelman. This project is independent and not endorsed or operated by the reference artist. The code sourcing and visual recreation decisions are recorded in the catalog and audit.
+The original audio payloads are excluded and the demo audio pathways intentionally silenced. Do not restore protected music, sound recordings or unavailable art. The source provenance and distribution checklist is in [provenance](docs/provenance.md).
 
-- Upstream visual implementations are retained only where the MIT license was verified. Each imported package has the relevant copyright and license notice and source attribution. No upstream author credit is replaced by Brajesh Kumar's name.
-- Original visual reconstructions use original code and recreated geometric or illustrative surfaces where the original source, art or font is unavailable. They are not identical upstream files.
-- Original BRAJ identity and portfolio artwork are distinct from the original FINK brand and artwork.
-- Audio is intentionally excluded. No media recordings, protected songs, voice files or microphone access are provided.
+## Privacy and security
 
-## Privacy and safety
+The controls are demonstrations of local sample state. Labels such as Send, Buy, Delete, Deploy, record, voice or Publish do not indicate actual transactions, recording, remote tasks or account access. Do not enter secrets or private data in examples. The contact route may open an email composer through explicit user action. The browser and hosting platform still have their own security constraints. Report suspected vulnerabilities using [SECURITY](SECURITY.md); do not disclose private details in issues.
 
-Demonstrations use local sample data. A control labelled Send, Buy, Delete, Transfer, Deploy or Publish changes only simulated browser state; it does not perform a real transaction or send an external request. The contact page opens the user's own email composer only when asked. 
+## Maintaining the project
+
+- [Contribution guide](CONTRIBUTING.md) — meaningful one-path commits, actual behavior verification and provenance.
+- [Support](SUPPORT.md) — distinguish source, preview, deployment and rights questions.
+- [Community conduct](CODE_OF_CONDUCT.md) — respectful, constructive collaboration.
+- [Changelog](CHANGELOG.md) — documentation and actual source scope changes without fictional releases.
+- [Repository documentation map](docs/README.md) — installation, architecture, accessibility, testing, provenance and governance.
