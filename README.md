@@ -143,3 +143,7 @@ The controls are demonstrations of local sample state. Labels such as Send, Buy,
 - [Community conduct](CODE_OF_CONDUCT.md) — respectful, constructive collaboration.
 - [Changelog](CHANGELOG.md) — documentation and actual source scope changes without fictional releases.
 - [Repository documentation map](docs/README.md) — installation, architecture, accessibility, testing, provenance and governance.
+
+## Original-control distribution
+
+The independently reviewed 44-control code-only subset has a distinct release boundary: 82 attributed complete implementations, 11 uncertain visual studies, 116 preview-only entries, and all gallery assets are excluded from new package archives. The private mixed-source manifests and original notices are preserved. The umbrella and individual preview packages are prepared for GitHub Packages; public npm staging remains deferred. Read the [distribution guide](docs/DISTRIBUTION.md) for exact entry points, offline verification and staged-ready preparation.
