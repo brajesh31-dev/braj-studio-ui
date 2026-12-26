@@ -10,10 +10,10 @@ A generated archive carries the MIT license only for its included original softw
 
 | Registry or channel | Scope | Package count | Intended state |
 |---|---|---:|---|
-| GitHub Packages | @brajesh31-dev | 45 | Code-only preview publication after gates |
+| GitHub Packages | @brajesh31-dev | 45 | 45 public code-only previews verified |
 | Public npm personal | @brajesh31 | 45 | Official staging-ready archives only |
 | Public npm organization | @brajesh31-dev | 45 | Official staging-ready archives only |
-| GitHub Releases | repository tags | 45 | Named umbrella and component prereleases after gates |
+| GitHub Releases | repository tags | 45 | 45 named prereleases verified |
 
 The umbrella **@brajesh31-dev/braj-studio-ui@0.1.0** and every component use version 0.1.0 (preview). Neither npm package preparation nor a GitHub prerelease implies a public npm registry version. Use npm install only after independently confirming the selected registry version. The GitHub Packages scope shares the organization npm namespace but uses https://npm.pkg.github.com instead of https://registry.npmjs.org; install with a registry-specific configuration. No credentials belong in repository files.
 
@@ -89,6 +89,8 @@ node tools/prepare-preview.mjs . /tmp/braj-personal brajesh31 npm EXACT_SHA
 The first scope is the personal account name (without @). Use brajesh31-dev for the existing organization. Use channel github only with brajesh31-dev. Replace EXACT_SHA with the exact source commit (40 hexadecimal characters). The script rejects changed source digests, unintended imports/media, mismatched manifests, unreviewed records, and nonempty output directories. It verifies the tar allowlist, each source byte, archive SHA-1/SHA-256, and then installs all 45 packages with offline npm and verifies both installed entry points against the source. The archive CI also loads actual installed packages in a browser, registers all 44 tags in both individual and umbrella modes, creates independent instances and checks three representative real keyboard state changes.
 
 ## GitHub publication
+
+The first release was completed from `03cd45604715a0d8821033884d8325a3d65c3220`: 45 public packages, 45 named v0.1.0 prereleases, 135 exact attachment digests, and all 46 jobs successful in the [release workflow](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51955955664). 44 immutable [jsDelivr source files](https://cdn.jsdelivr.net/gh/brajesh31-dev/braj-studio-ui@03cd45604715a0d8821033884d8325a3d65c3220/kits/glass/refraction-ruler/component.js) matched the reviewed runtime bytes. See the [release archive list](https://github.com/brajesh31-dev/braj-studio-ui/releases) and [durable staging inventory](STAGING-INVENTORY.md). The npm scope archives remain prepared only.
 
 A separate manual release workflow requires successful Pages, documentation, and archive workflows for the identical main commit. It publishes explicitly to GitHub Packages only, with public access and preview dist-tag; each named prerelease carries the exact tarball, evidence JSON, checksum and corresponding source commit. The umbrella release is v0.1.0; component tags are kit--slug-v0.1.0. Inspect each job and exact attachment hashes before reporting publication. Do not dispatch again if only a subset succeeds: reconcile public records first.
 
