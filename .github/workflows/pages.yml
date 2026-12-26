@@ -1,46 +1,44 @@
 name: Verify and deploy Braj Studio
 on:
-  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['pages-ready.txt']
+  workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
-  group: github-pages
+  group: braj-studio-pages
   cancel-in-progress: true
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - name: Check out main
-        uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Verify uploaded packages and prepare Pages site
+      - name: Check every existing complete package offline
         run: |
-          if test -f pages-ready.txt && grep -qx full pages-ready.txt; then
-            node tools/verify-packages.cjs .
-            node tools/build-pages.cjs . _site /braj-studio-ui
-          else
-            node tools/build-pages.cjs . _site /braj-studio-ui --partial
-          fi
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v4
+          node tools/verify-packages.cjs . --partial
+          node tools/build-pages.cjs . _site /braj-studio-ui --partial
+      - name: Verify native portfolio and controls on desktop and mobile
+        run: |
+          npm install --prefix "$RUNNER_TEMP/braj-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+          "$RUNNER_TEMP/braj-browser/node_modules/.bin/playwright" install --only-shell chromium
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/braj-browser/node_modules/playwright"
+          node tests/browser.cjs _site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: _site
   deploy:
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
     needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy site
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
         id: deployment
-        uses: actions/deploy-pages@v4
