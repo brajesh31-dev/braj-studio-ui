@@ -51,7 +51,6 @@ outputFile('app.js',s=>{
   s=s.replace('253 controls from 21 original sets. Every demo responds to you, and underneath the animation is a real interface.',readyCount+' of 253 component source packages published. The rest are interactive preview prototypes; downloads will appear as source uploads finish.');
   s=s.replace("(kit?.licensed?'Attributed upstream visual runtime; audio removed.':kit?.visualReconstruction?'Original visual reconstruction from the observed reference; no upstream source available.':'Original locally implemented demonstration.')","(kit?.published===false?'Interactive preview prototype; standalone source upload pending.':kit?.licensed?'Attributed upstream visual runtime; audio removed.':kit?.visualReconstruction?'Original visual reconstruction from the observed reference; no upstream source available.':'Original locally implemented demonstration.')");
   s=s.replace("+esc(st.name)+'</p>","+esc(st.name)+(k?.published===false?' · Preview only':'')+'</p>");
-  s=s.replace("<button class=\"blackbtn copy\">Copy</button>","<button class=\"blackbtn copy\">Copy</button>");
   s=s.replace("e.currentTarget.textContent='Copied'","e.currentTarget.textContent=kit?.published===false?'Source pending':'Copied'");
  }
  const declaration="const mount="+JSON.stringify(prefix)+";";
@@ -82,8 +81,48 @@ outputFile('index.html',s=>s.replace(/(?:href|src)="([^"]+\.(?:css|js))"/g,(full
 const ctx=vm.createContext({});
 vm.runInContext(read('catalog.js')+';globalThis.routes=Object.values(PROJECTS).flat().map(p=>p.id);',ctx);
 const routes=['components','interfaces','worlds','tech-demos','games','about','contact','how-i-work','credits','privacy','terms','project/print-workshop',...ctx.routes.map(id=>'project/'+id)];
-for(const route of routes){const dir=path.join(out,route);fs.mkdirSync(dir,{recursive:true});fs.copyFileSync(path.join(out,'index.html'),path.join(dir,'index.html'));}
-fs.copyFileSync(path.join(out,'index.html'),path.join(out,'404.html'));
+const site='https://brajesh31-dev.github.io'+prefix+'/';
+const projectMeta=vm.runInContext('Object.values(PROJECTS).flat().map(({id,name,desc})=>({id,name,desc}))',ctx);
+const routeMeta={
+ '': ['Brajesh Kumar — Interactive interfaces and creative technology','Creative-technology portfolio, experimental interfaces, worlds, technical demonstrations and playful interactive studies.'],
+ components: ['Component catalog | Braj Studio UI',readyCount+' complete standalone source packages and '+skipped.length+' preview-only entries across 21 themed UI kits.'],
+ interfaces:['Interfaces | Braj Studio UI','Browse themed interface studies, native UI controls and expressive motion.'],
+ worlds:['Worlds | Braj Studio UI','Explore illustrated interactive environments and layered visual studies.'],
+ 'tech-demos':['Technical demonstrations | Braj Studio UI','Explore local interactive mechanisms, parallax and application prototypes.'],
+ games:['Games | Braj Studio UI','Play local interactive game studies and explore interface experimentation.'],
+ about:['About | Braj Studio UI','About Brajesh Kumar and the independent Braj Studio creative technology portfolio.'],
+ contact:['Contact | Braj Studio UI','Contact and collaboration information for Braj Studio.'],
+ 'how-i-work':['How I Work | Braj Studio UI','A methodology for interactive design, motion, experimentation and implementation.'],
+ credits:['Credits | Braj Studio UI','Attribution and provenance for original and credited reference material.'],
+ privacy:['Privacy | Braj Studio UI','Privacy notes for local interactive demonstrations and the portfolio.'],
+ terms:['Terms | Braj Studio UI','Terms and licensing context for the portfolio, reference studies and source materials.'],
+ 'project/print-workshop':['Print Workshop | Braj Studio UI','Interactive print-inspired controls and original visual study.']
+};
+for(const p of projectMeta)routeMeta['project/'+p.id]=[p.name+' | Braj Studio UI',p.desc];
+const escapeHtml=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const html=fs.readFileSync(path.join(out,'index.html'),'utf8');
+for(const route of ['',...new Set(routes)]){
+ const dest=route?path.join(out,route):out;fs.mkdirSync(dest,{recursive:true});
+ const [title,desc]=routeMeta[route]||[route+' | Braj Studio UI','Independent creative technology and interactive visual study.'];
+ const url=site+(route?route+'/':'');
+ const tags=[
+  '<link rel="canonical" href="'+escapeHtml(url)+'">',
+  '<meta property="og:type" content="website">',
+  '<meta property="og:site_name" content="Braj Studio UI">',
+  '<meta property="og:title" content="'+escapeHtml(title)+'">',
+  '<meta property="og:description" content="'+escapeHtml(desc)+'">',
+  '<meta property="og:url" content="'+escapeHtml(url)+'">',
+  '<meta property="og:image" content="'+escapeHtml(site+'assets/braj-hero.png')+'">',
+  '<meta name="twitter:card" content="summary_large_image">'
+ ].join('\n');
+ let page=html.replace(/<title>[^<]*<\/title>/,'<title>'+escapeHtml(title)+'</title>').replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+escapeHtml(desc)+'">').replace('</head>',tags+'\n</head>');
+ fs.writeFileSync(path.join(dest,'index.html'),page);
+}
+const sitemapUrls=['',...new Set(routes)].map(route=>site+(route?route+'/':''));
+fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+sitemapUrls.map(url=>'  <url><loc>'+escapeHtml(url)+'</loc></url>').join('\n')+'\n</urlset>\n');
+fs.writeFileSync(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+site+'sitemap.xml\n');
+// Fallback routes are intentionally not an independently indexable duplicate.
+fs.writeFileSync(path.join(out,'404.html'),html.replace('</head>','<meta name="robots" content="noindex">\n</head>'));
 fs.writeFileSync(path.join(out,'.nojekyll'),'');
 for(const f of ['app.js','controls.js','licensed-map.js','catalog.js']){const r=cp.spawnSync(process.execPath,['--check',path.join(out,f)],{encoding:'utf8'});if(r.status!==0)throw new Error(r.stderr);}
 console.log('Verified '+readyCount+' complete component packages; '+skipped.length+' preview-only; prepared '+routes.length+' routes at '+prefix);
