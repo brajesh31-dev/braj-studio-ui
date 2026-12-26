@@ -33,7 +33,7 @@ Braj Studio groups interactive visual experiments by four portfolio rooms. Origi
 | Complete separate visual reconstruction packages | 55 |
 | Public registry releases asserted | 0 |
 
-The most recent recorded Pages baseline was 125 complete packages (commit 84cf07fbf529bdc2eca2af7e87fc8d43a400ad67, [run 51707746091](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51707746091)). Current source counts are independently based on complete manifest-required files; a Pages deployment may lag source. An inventory entry, historic observation, preview card or package name does **not** establish public standalone availability. The remaining 116 entries are deliberately treated as preview-only here.
+The previous recorded Pages baseline was 125 complete packages (commit 84cf07fbf529bdc2eca2af7e87fc8d43a400ad67, [run 51707746091](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51707746091)). Current verified Pages deployment at commit `610ee0b491e5508f8618eb3d21713b4b49ba7015` ([run 51949873589](https://github.com/brajesh31-dev/braj-studio-ui/actions/runs/51949873589)) serves all 137 complete standalone source packages, with the deployed public manifest independently compared byte-for-byte to the built artifact. The 116 other catalog entries remain preview-only. Current source counts are independently based on complete manifest-required files; a Pages deployment may lag source. An inventory entry, historic observation, preview card or package name does **not** establish public standalone availability. The remaining 116 entries are deliberately treated as preview-only here.
 
 ## Portfolio routes
 
@@ -124,7 +124,7 @@ Accessibility is behavior, not a declaration. Real keyboard focus, labels, motio
 
 ## Testing and deployment
 
-Run the available partial checks; inspect verified and skipped counts. Full validation is gated until all required files exist. GitHub Pages has a manual workflow and push marker, and historical success does not automatically transfer to a newer commit. Record commit/run URLs and verify actual deployed results before claiming live. See [testing](docs/testing.md) for exact current gates and gaps. No pipeline publishes packages or release artifacts merely because documentation is changed.
+Run the available partial checks; inspect verified and skipped counts. Full validation is gated until all required files exist. GitHub Pages now verifies all complete source packages offline and runs desktop/mobile browser tests before deploying on main pushes or manual dispatch. The deployed site includes route-specific canonical and social metadata, 47 sitemap URLs and a noindex fallback. Historical success does not automatically transfer to a newer commit. Record commit/run URLs and verify actual deployed results before claiming live. See [testing](docs/testing.md) for exact current gates and gaps. The [security hardening record](docs/security-hardening.md) documents the minimal UUID generator fixes and build cleanup. No pipeline publishes packages or release artifacts merely because documentation is changed.
 
 ## Provenance and distribution
 
